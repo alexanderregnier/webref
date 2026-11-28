@@ -1,7 +1,7 @@
 {
   "type": "crawl",
   "title": "Reffy crawl",
-  "date": "2026-11-28T08:18:41.324Z",
+  "date": "2026-11-28T20:29:51.221Z",
   "options": {
     "fallback": "ed/index.json",
     "output": "report",
@@ -6952,9 +6952,9 @@
       ],
       "crawled": "https://tc39.es/ecma262/multipage/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 27 Nov 2026 21:46:44 GMT"
+        "lastModified": "Sat, 28 Nov 2026 17:22:14 GMT"
       },
-      "date": "27 November 2026",
+      "date": "28 November 2026",
       "links": "links/ecmascript.json",
       "refs": "refs/ecmascript.json",
       "dfns": "dfns/ecmascript.json",
@@ -9176,10 +9176,10 @@
       ],
       "crawled": "https://w3c.github.io/vc-recognized-entities/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 23 Nov 2026 13:33:33 GMT"
+        "lastModified": "Sat, 28 Nov 2026 20:20:28 GMT"
       },
       "generator": "respec",
-      "date": "23 November 2026",
+      "date": "28 November 2026",
       "algorithms": "algorithms/vc-recognized-entities.json",
       "links": "links/vc-recognized-entities.json",
       "refs": "refs/vc-recognized-entities.json",
@@ -41724,10 +41724,10 @@
       ],
       "crawled": "https://gpuweb.github.io/gpuweb/",
       "crawlCacheInfo": {
-        "lastModified": "Thu, 26 Nov 2026 13:59:58 GMT"
+        "lastModified": "Sat, 28 Nov 2026 14:24:42 GMT"
       },
       "generator": "bikeshed",
-      "date": "26 November 2026",
+      "date": "28 November 2026",
       "algorithms": "algorithms/webgpu.json",
       "links": "links/webgpu.json",
       "refs": "refs/webgpu.json",
@@ -43022,10 +43022,10 @@
       ],
       "crawled": "https://gpuweb.github.io/gpuweb/wgsl/",
       "crawlCacheInfo": {
-        "lastModified": "Thu, 26 Nov 2026 13:59:58 GMT"
+        "lastModified": "Sat, 28 Nov 2026 14:24:42 GMT"
       },
       "generator": "bikeshed",
-      "date": "26 November 2026",
+      "date": "28 November 2026",
       "algorithms": "algorithms/WGSL.json",
       "links": "links/WGSL.json",
       "refs": "refs/WGSL.json",
