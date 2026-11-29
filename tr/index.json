@@ -1,7 +1,7 @@
 {
   "type": "crawl",
   "title": "Reffy crawl",
-  "date": "2026-11-28T08:52:35.907Z",
+  "date": "2026-11-29T08:35:51.687Z",
   "options": {
     "fallback": "tr/index.json",
     "output": "report",
@@ -811,7 +811,7 @@
         "https://aomediacodec.github.io/av1-spec/"
       ],
       "crawled": "https://aomediacodec.github.io/av1-spec/av1-spec.pdf",
-      "date": "28 November 2026",
+      "date": "29 November 2026",
       "links": "links/av1-spec.json",
       "cddl": []
     },
@@ -10978,11 +10978,11 @@
       ],
       "crawled": "https://www.w3.org/TR/did-resolution/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 27 Nov 2026 16:41:19 GMT"
+        "lastModified": "Sat, 28 Nov 2026 22:41:18 GMT"
       },
       "generator": "respec",
-      "date": "27 November 2026",
-      "revision": "792795887d5a6d8f95c6a0969c2d1d4db32c9aba",
+      "date": "28 November 2026",
+      "revision": "4fc32f0bba971a7ddccd667652ac36752e734257",
       "algorithms": "algorithms/did-resolution.json",
       "links": "links/did-resolution.json",
       "refs": "refs/did-resolution.json",
@@ -14572,11 +14572,11 @@
       ],
       "crawled": "https://www.w3.org/TR/mathml4/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 21 Nov 2026 08:28:45 GMT"
+        "lastModified": "Sun, 29 Nov 2026 03:38:31 GMT"
       },
       "generator": "respec",
-      "date": "21 November 2026",
-      "revision": "6b193edbb1eeed6a325597d6b714f7b3970cbfe8",
+      "date": "29 November 2026",
+      "revision": "c5db2bcd70c8e7835d921836f8cd1482cbbcf505",
       "algorithms": "algorithms/mathml4.json",
       "links": "links/mathml4.json",
       "refs": "refs/mathml4.json",
@@ -26360,11 +26360,11 @@
       ],
       "crawled": "https://www.w3.org/TR/WGSL/",
       "crawlCacheInfo": {
-        "lastModified": "Thu, 26 Nov 2026 13:59:56 GMT"
+        "lastModified": "Sat, 28 Nov 2026 14:24:27 GMT"
       },
       "generator": "bikeshed",
-      "date": "26 November 2026",
-      "revision": "a07208df46b8e1b6d4c54b5149ef49cfa082298d",
+      "date": "28 November 2026",
+      "revision": "8cd78d6b361c10ba3f4011a71e49d8682961b5cf",
       "algorithms": "algorithms/WGSL.json",
       "links": "links/WGSL.json",
       "refs": "refs/WGSL.json",
