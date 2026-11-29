@@ -11,6 +11,7 @@
       "https://tc39.es/ecma262/multipage/": {},
       "https://untp.unece.org/docs/specification/DigitalIdentityAnchor/": {},
       "https://url.spec.whatwg.org/": {},
+      "https://w3c.github.io/vc-recognized-entities-test-suite/": {},
       "https://w3c.github.io/vc-recognized-entities/threat-model/": {},
       "https://www.etsi.org/deliver/etsi_ts/119600_119699/119612/02.01.01_60/ts_119612v020101p.pdf": {},
       "https://www.rfc-editor.org/info/bcp14": {},
@@ -22,7 +23,8 @@
       "https://www.w3.org/TR/": {},
       "https://www.w3.org/TR/cid-1.0/": {},
       "https://www.w3.org/TR/shacl/": {},
-      "https://www.w3.org/TR/vc-data-model-2.0/": {
+      "https://www.w3.org/TR/vc-data-model-2.0/": {},
+      "https://www.w3.org/TR/vc-data-model-2.1/": {
         "anchors": [
           "identifiers",
           "types",
@@ -36,10 +38,11 @@
           "problem-details",
           "CRYPTOGRAPHIC_SECURITY_ERROR",
           "security-considerations",
-          "privacy-considerations"
+          "privacy-considerations",
+          "base-context",
+          "vocabularies"
         ]
       },
-      "https://www.w3.org/TR/vc-recognized-entities-1.0/": {},
       "https://www.w3.org/TR/vc-recognized-entities-threat-model-1.0/": {
         "anchors": [
           "unauthorized-issuer-spoofing",
@@ -83,13 +86,15 @@
       "https://www.w3.org/groups/wg/vc/ipr": {},
       "https://www.w3.org/policies/patent-policy/": {
         "anchors": [
+          "sec-Requirements",
           "def-essential",
           "sec-Disclosure"
         ]
       },
       "https://www.w3.org/policies/process/20250818/": {
         "anchors": [
-          "recs-and-notes"
+          "recs-and-notes",
+          "dfn-wide-review"
         ]
       }
     },
