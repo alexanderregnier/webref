@@ -1,7 +1,7 @@
 {
   "type": "crawl",
   "title": "Reffy crawl",
-  "date": "2026-11-29T08:35:51.687Z",
+  "date": "2026-11-30T09:44:53.994Z",
   "options": {
     "fallback": "tr/index.json",
     "output": "report",
@@ -811,7 +811,7 @@
         "https://aomediacodec.github.io/av1-spec/"
       ],
       "crawled": "https://aomediacodec.github.io/av1-spec/av1-spec.pdf",
-      "date": "29 November 2026",
+      "date": "30 November 2026",
       "links": "links/av1-spec.json",
       "cddl": []
     },
@@ -11039,11 +11039,11 @@
       ],
       "crawled": "https://www.w3.org/TR/digital-credentials/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 28 Nov 2026 06:47:44 GMT"
+        "lastModified": "Mon, 30 Nov 2026 02:35:29 GMT"
       },
       "generator": "respec",
-      "date": "28 November 2026",
-      "revision": "fc869e7f51dcff14670ab230decddf659597e775",
+      "date": "30 November 2026",
+      "revision": "e6cc58a1b843c72891a8581fe6fc3ea1fb85de4b",
       "algorithms": "algorithms/digital-credentials.json",
       "links": "links/digital-credentials.json",
       "refs": "refs/digital-credentials.json",
@@ -16115,11 +16115,11 @@
       ],
       "crawled": "https://www.w3.org/TR/navigation-timing-2/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 28 Nov 2026 03:22:30 GMT"
+        "lastModified": "Sun, 29 Nov 2026 18:10:23 GMT"
       },
       "generator": "bikeshed",
-      "date": "28 November 2026",
-      "revision": "b3eb6ac6d3ecb4866621955441b322f57c1d296a",
+      "date": "29 November 2026",
+      "revision": "5e3dc37c24846b65634ff054f15db2dc6b23017c",
       "algorithms": "algorithms/navigation-timing-2.json",
       "links": "links/navigation-timing-2.json",
       "refs": "refs/navigation-timing-2.json",
@@ -18720,11 +18720,11 @@
       ],
       "crawled": "https://www.w3.org/TR/screen-orientation/",
       "crawlCacheInfo": {
-        "lastModified": "Thu, 26 Nov 2026 07:31:56 GMT"
+        "lastModified": "Mon, 30 Nov 2026 03:03:34 GMT"
       },
       "generator": "respec",
-      "date": "26 November 2026",
-      "revision": "b99013395ec353d97267d5431278ac2c7a71038f",
+      "date": "30 November 2026",
+      "revision": "3ac81744dc1492090104a5ee2ac241bd01090e34",
       "algorithms": "algorithms/screen-orientation.json",
       "links": "links/screen-orientation.json",
       "refs": "refs/screen-orientation.json",
@@ -21964,11 +21964,11 @@
       ],
       "crawled": "https://www.w3.org/TR/vc-data-model-2.1/",
       "crawlCacheInfo": {
-        "lastModified": "Thu, 22 Oct 2026 04:21:15 GMT"
+        "lastModified": "Sun, 29 Nov 2026 21:57:33 GMT"
       },
       "generator": "respec",
-      "date": "22 October 2026",
-      "revision": "8838afd011a17758a225cfb742275592b82c53df",
+      "date": "29 November 2026",
+      "revision": "b7fb3ab7f998442638fc14e9bda6a53621f3c7f8",
       "algorithms": "algorithms/vc-data-model-2.1.json",
       "links": "links/vc-data-model-2.1.json",
       "refs": "refs/vc-data-model-2.1.json",
@@ -26985,11 +26985,11 @@
       ],
       "crawled": "https://www.w3.org/TR/yaml-ld-10/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 24 Oct 2026 07:10:41 GMT"
+        "lastModified": "Sun, 29 Nov 2026 13:55:43 GMT"
       },
       "generator": "respec",
-      "date": "24 October 2026",
-      "revision": "fafcf7ae69d5e5cb7402e71dfd5cd2c03c18f29f",
+      "date": "29 November 2026",
+      "revision": "4ace9ad3965464b299894208eb1f666024639eb2",
       "links": "links/yaml-ld-10.json",
       "refs": "refs/yaml-ld-10.json",
       "idl": "idl/yaml-ld.idl",
