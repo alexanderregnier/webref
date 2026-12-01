@@ -6,8 +6,8 @@
   "links": {
     "rawlinks": {
       "https://en.wikipedia.org/wiki/Total_order": {},
+      "https://github.com/w3c/vc-bitstring-status-list": {},
       "https://infra.spec.whatwg.org/": {},
-      "https://url.spec.whatwg.org/": {},
       "https://w3c.github.io/cbor-ld/": {
         "anchors": [
           "json-ld-to-cbor-ld-encoding-algorithm",
@@ -27,6 +27,12 @@
           "base-encode",
           "multibase-0",
           "base-decode"
+        ]
+      },
+      "https://www.w3.org/TR/vc-bitstring-status-list-1.1/": {
+        "anchors": [
+          "bitstring-to-terse",
+          "terse-to-bitstring"
         ]
       },
       "https://www.w3.org/TR/vc-bitstring-status-list/": {
@@ -76,8 +82,7 @@
       "https://infra.spec.whatwg.org/": {
         "anchors": [
           "string",
-          "ordered-map",
-          "struct"
+          "ordered-map"
         ]
       },
       "https://www.w3.org/TR/vc-data-model-2.0/": {

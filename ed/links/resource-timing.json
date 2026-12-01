@@ -123,6 +123,7 @@
         "anchors": [
           "concept-fetch",
           "http-scheme",
+          "fetch-timing-info-start-time",
           "concept-request",
           "concept-request-client",
           "fetch-timing-info",
@@ -154,8 +155,7 @@
           "fetch-timing-info-render-blocking",
           "fetch-timing-info-service-worker-timing-info",
           "create-an-opaque-timing-info",
-          "concept-response",
-          "fetch-timing-info-start-time"
+          "concept-response"
         ]
       },
       "https://html.spec.whatwg.org/multipage/embedded-content.html": {
@@ -267,20 +267,22 @@
       "https://w3c.github.io/performance-timeline/": {
         "anchors": [
           "performanceentry",
+          "dom-performanceentry-starttime",
+          "dom-performanceentry-duration",
           "dom-performanceobserver-supportedentrytypes"
         ]
       },
       "https://webidl.spec.whatwg.org/": {
         "anchors": [
-          "Exposed",
+          "this",
           "idl-DOMString",
+          "Exposed",
           "idl-ByteString",
           "idl-unsigned-long-long",
           "idl-unsigned-short",
           "Default",
           "idl-object",
           "default-tojson-steps",
-          "this",
           "idl-undefined",
           "idl-unsigned-long"
         ]
