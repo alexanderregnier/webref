@@ -1,7 +1,7 @@
 {
   "type": "crawl",
   "title": "Reffy crawl",
-  "date": "2026-11-30T09:44:53.994Z",
+  "date": "2026-12-01T17:17:40.363Z",
   "options": {
     "fallback": "tr/index.json",
     "output": "report",
@@ -811,7 +811,7 @@
         "https://aomediacodec.github.io/av1-spec/"
       ],
       "crawled": "https://aomediacodec.github.io/av1-spec/av1-spec.pdf",
-      "date": "30 November 2026",
+      "date": "1 December 2026",
       "links": "links/av1-spec.json",
       "cddl": []
     },
@@ -1170,11 +1170,11 @@
       ],
       "crawled": "https://www.w3.org/TR/appmanifest/",
       "crawlCacheInfo": {
-        "lastModified": "Wed, 18 Nov 2026 03:05:06 GMT"
+        "lastModified": "Tue, 01 Dec 2026 09:25:16 GMT"
       },
       "generator": "respec",
-      "date": "18 November 2026",
-      "revision": "f0074eaadad8a0e85e1bfa4ee1dd7a86bee66e50",
+      "date": "01 December 2026",
+      "revision": "0344875711dc31ff3a7bd987ccfa6126851bc48f",
       "algorithms": "algorithms/appmanifest.json",
       "links": "links/appmanifest.json",
       "refs": "refs/appmanifest.json",
@@ -1843,11 +1843,11 @@
       ],
       "crawled": "https://www.w3.org/TR/cbor-ld-10/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 09 Nov 2026 16:06:47 GMT"
+        "lastModified": "Tue, 01 Dec 2026 07:57:01 GMT"
       },
       "generator": "respec",
-      "date": "09 November 2026",
-      "revision": "d22f716af8a1e24d93d1a7d2c37037ac535b8278",
+      "date": "01 December 2026",
+      "revision": "4ce7ea7c4e67cf874cefc7baa98f09ae73c9ff17",
       "algorithms": "algorithms/cbor-ld-10.json",
       "links": "links/cbor-ld-10.json",
       "refs": "refs/cbor-ld-10.json",
@@ -10978,11 +10978,11 @@
       ],
       "crawled": "https://www.w3.org/TR/did-resolution/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 28 Nov 2026 22:41:18 GMT"
+        "lastModified": "Mon, 30 Nov 2026 14:46:38 GMT"
       },
       "generator": "respec",
-      "date": "28 November 2026",
-      "revision": "4fc32f0bba971a7ddccd667652ac36752e734257",
+      "date": "30 November 2026",
+      "revision": "71af474afb0df7478786444a4d1898ee17992c4c",
       "algorithms": "algorithms/did-resolution.json",
       "links": "links/did-resolution.json",
       "refs": "refs/did-resolution.json",
@@ -11986,11 +11986,11 @@
       ],
       "crawled": "https://www.w3.org/TR/epub-34/",
       "crawlCacheInfo": {
-        "lastModified": "Wed, 25 Nov 2026 23:47:35 GMT"
+        "lastModified": "Tue, 01 Dec 2026 14:06:14 GMT"
       },
       "generator": "respec",
-      "date": "25 November 2026",
-      "revision": "0f083b05855e4d1a77f2db4907fe04d6c0412240",
+      "date": "01 December 2026",
+      "revision": "37a754ef4389d36a15fa7577f7aeedf7bcff1ec4",
       "algorithms": "algorithms/epub-34.json",
       "links": "links/epub-34.json",
       "refs": "refs/epub-34.json",
@@ -18588,11 +18588,11 @@
       ],
       "crawled": "https://www.w3.org/TR/resource-timing/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 02 Nov 2026 10:36:21 GMT"
+        "lastModified": "Mon, 30 Nov 2026 14:29:41 GMT"
       },
       "generator": "bikeshed",
-      "date": "2 November 2026",
-      "revision": "b689926ce0eeccd5c07c8a08d118e70a902c858a",
+      "date": "30 November 2026",
+      "revision": "4149bac96395de9411d5e043e0cfcc98ac30fcc6",
       "algorithms": "algorithms/resource-timing.json",
       "links": "links/resource-timing.json",
       "refs": "refs/resource-timing.json",
@@ -18986,11 +18986,11 @@
       ],
       "crawled": "https://www.w3.org/TR/secure-payment-confirmation/",
       "crawlCacheInfo": {
-        "lastModified": "Tue, 24 Nov 2026 18:10:53 GMT"
+        "lastModified": "Mon, 30 Nov 2026 14:43:41 GMT"
       },
       "generator": "bikeshed",
-      "date": "24 November 2026",
-      "revision": "a8afb7170bd3f271a9ab85d75eb3e922e24d5c89",
+      "date": "30 November 2026",
+      "revision": "51b1daf31da2920818a2fc75e892ad49ea579c07",
       "algorithms": "algorithms/secure-payment-confirmation.json",
       "links": "links/secure-payment-confirmation.json",
       "refs": "refs/secure-payment-confirmation.json",
@@ -19899,11 +19899,11 @@
       ],
       "crawled": "https://www.w3.org/TR/sparql12-query/",
       "crawlCacheInfo": {
-        "lastModified": "Thu, 19 Nov 2026 17:32:46 GMT"
+        "lastModified": "Tue, 01 Dec 2026 08:50:21 GMT"
       },
       "generator": "respec",
-      "date": "19 November 2026",
-      "revision": "027e007afaf6f986d36a06a95cee3dffe9b10ea4",
+      "date": "01 December 2026",
+      "revision": "73c7c1180474c0c5e749c418b4875f3c848be470",
       "algorithms": "algorithms/sparql12-query.json",
       "links": "links/sparql12-query.json",
       "refs": "refs/sparql12-query.json",
@@ -21631,11 +21631,11 @@
       ],
       "crawled": "https://www.w3.org/TR/vc-barcodes-1.0/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 22 Aug 2026 20:55:16 GMT"
+        "lastModified": "Mon, 30 Nov 2026 15:20:48 GMT"
       },
       "generator": "respec",
-      "date": "22 August 2026",
-      "revision": "25cd10bcbb7fc0b2be91cfc84aed7437f27aac7d",
+      "date": "30 November 2026",
+      "revision": "2056505ea782a60bea3e7ff2eaba20b2dce7d2a2",
       "algorithms": "algorithms/vc-barcodes-1.0.json",
       "links": "links/vc-barcodes-1.0.json",
       "refs": "refs/vc-barcodes-1.0.json",
@@ -21799,11 +21799,11 @@
       ],
       "crawled": "https://www.w3.org/TR/vc-data-integrity-1.1/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 23 Nov 2026 16:17:50 GMT"
+        "lastModified": "Tue, 01 Dec 2026 16:51:27 GMT"
       },
       "generator": "respec",
-      "date": "23 November 2026",
-      "revision": "72a3b00a4c7ac943d4ed9be0b31080c9929c1cc6",
+      "date": "01 December 2026",
+      "revision": "92f9c37dd2072b48cf7cb796d9a3fde6bda46e4b",
       "algorithms": "algorithms/vc-data-integrity-1.1.json",
       "links": "links/vc-data-integrity-1.1.json",
       "refs": "refs/vc-data-integrity-1.1.json",
@@ -22407,11 +22407,11 @@
       ],
       "crawled": "https://www.w3.org/TR/vc-render-method/",
       "crawlCacheInfo": {
-        "lastModified": "Tue, 13 Oct 2026 13:47:34 GMT"
+        "lastModified": "Tue, 01 Dec 2026 16:16:43 GMT"
       },
       "generator": "respec",
-      "date": "13 October 2026",
-      "revision": "5a8516a29e88cdbf7d87818764e70afd2dae74af",
+      "date": "01 December 2026",
+      "revision": "3c55a4499859515905850a4496fb0e033f89ec4f",
       "algorithms": "algorithms/vc-render-method.json",
       "links": "links/vc-render-method.json",
       "refs": "refs/vc-render-method.json",
@@ -23071,11 +23071,11 @@
       ],
       "crawled": "https://www.w3.org/TR/wasm-core-2/",
       "crawlCacheInfo": {
-        "lastModified": "Tue, 24 Nov 2026 19:35:50 GMT"
+        "lastModified": "Tue, 01 Dec 2026 16:35:15 GMT"
       },
       "generator": "bikeshed",
-      "date": "24 November 2026",
-      "revision": "19f993652661ab943857f405751a55565bb3ca9a",
+      "date": "1 December 2026",
+      "revision": "e6c34c0abeba240c8cac293800964b06e1ef1bc6",
       "algorithms": "algorithms/wasm-core-2.json",
       "links": "links/wasm-core-2.json",
       "refs": "refs/wasm-core-2.json",
@@ -23144,11 +23144,11 @@
       ],
       "crawled": "https://www.w3.org/TR/wasm-js-api-2/",
       "crawlCacheInfo": {
-        "lastModified": "Tue, 24 Nov 2026 19:28:50 GMT"
+        "lastModified": "Tue, 01 Dec 2026 16:28:08 GMT"
       },
       "generator": "bikeshed",
-      "date": "24 November 2026",
-      "revision": "19f993652661ab943857f405751a55565bb3ca9a",
+      "date": "1 December 2026",
+      "revision": "e6c34c0abeba240c8cac293800964b06e1ef1bc6",
       "algorithms": "algorithms/wasm-js-api-2.json",
       "links": "links/wasm-js-api-2.json",
       "refs": "refs/wasm-js-api-2.json",
@@ -23210,11 +23210,11 @@
       ],
       "crawled": "https://www.w3.org/TR/wasm-web-api-2/",
       "crawlCacheInfo": {
-        "lastModified": "Tue, 24 Nov 2026 19:27:55 GMT"
+        "lastModified": "Tue, 01 Dec 2026 16:27:36 GMT"
       },
       "generator": "bikeshed",
-      "date": "24 November 2026",
-      "revision": "19f993652661ab943857f405751a55565bb3ca9a",
+      "date": "1 December 2026",
+      "revision": "e6c34c0abeba240c8cac293800964b06e1ef1bc6",
       "algorithms": "algorithms/wasm-web-api-2.json",
       "links": "links/wasm-web-api-2.json",
       "refs": "refs/wasm-web-api-2.json",
@@ -25124,11 +25124,11 @@
       ],
       "crawled": "https://www.w3.org/TR/webmidi/",
       "crawlCacheInfo": {
-        "lastModified": "Wed, 25 Nov 2026 17:52:22 GMT"
+        "lastModified": "Mon, 30 Nov 2026 16:35:21 GMT"
       },
       "generator": "respec",
-      "date": "25 November 2026",
-      "revision": "336888cf65109eda58c9f932fa7b4dd1c79cd14f",
+      "date": "30 November 2026",
+      "revision": "bf7b3ac9c92e7a503f0aad73a607c35d15b3d857",
       "algorithms": "algorithms/webmidi.json",
       "links": "links/webmidi.json",
       "refs": "refs/webmidi.json",
