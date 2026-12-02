@@ -133,8 +133,7 @@
           "concept-document-window",
           "notrestoredreasons",
           "create-a-notrestoredreasons-object",
-          "concept-document-nrr",
-          "queue-a-navigation-performanceentry"
+          "concept-document-nrr"
         ]
       },
       "https://html.spec.whatwg.org/multipage/origin.html": {
@@ -211,7 +210,8 @@
           "dom-performanceentry-starttime",
           "dom-performanceentry-duration",
           "supportedentrytypes-attribute",
-          "dfn-performance-entry-buffer"
+          "dfn-performance-entry-buffer",
+          "dfn-queue-a-performanceentry"
         ]
       },
       "https://www.w3.org/TR/resource-timing/": {
