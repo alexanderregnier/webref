@@ -182,6 +182,7 @@
       "https://drafts.csswg.org/css-overflow-3/": {
         "anchors": [
           "scroll-container",
+          "nearest-scroll-container",
           "scrollable-overflow-region",
           "scrollport",
           "propdef-overflow"

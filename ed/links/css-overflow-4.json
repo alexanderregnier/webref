@@ -67,6 +67,7 @@
       "http://wpt.live/css/css-overflow/line-clamp/discard/discard-multicol-002.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/discard/discard-multicol-003.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/discard/discard-multicol-004.html": {},
+      "http://wpt.live/css/css-overflow/line-clamp/discard/line-clamp-056.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-001.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-002.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-003.html": {},
@@ -111,6 +112,8 @@
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-042.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-043-crash.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-043.html": {},
+      "http://wpt.live/css/css-overflow/line-clamp/line-clamp-054.html": {},
+      "http://wpt.live/css/css-overflow/line-clamp/line-clamp-055.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-atomic-inline-after-clamp-point-crash.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-auto-001-crash.html": {},
       "http://wpt.live/css/css-overflow/line-clamp/line-clamp-auto-001.html": {},
@@ -521,6 +524,7 @@
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/discard/discard-multicol-002.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/discard/discard-multicol-003.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/discard/discard-multicol-004.html": {},
+      "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/discard/line-clamp-056.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-001.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-002.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-003.html": {},
@@ -565,6 +569,8 @@
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-042.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-043-crash.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-043.html": {},
+      "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-054.html": {},
+      "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-055.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-atomic-inline-after-clamp-point-crash.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-auto-001-crash.html": {},
       "https://github.com/web-platform-tests/wpt/blob/master/css/css-overflow/line-clamp/line-clamp-auto-001.html": {},
@@ -889,6 +895,7 @@
       "https://wpt.fyi/results/css/css-overflow/line-clamp/discard/discard-multicol-002.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/discard/discard-multicol-003.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/discard/discard-multicol-004.html": {},
+      "https://wpt.fyi/results/css/css-overflow/line-clamp/discard/line-clamp-056.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-001.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-002.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-003.html": {},
@@ -933,6 +940,8 @@
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-042.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-043-crash.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-043.html": {},
+      "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-054.html": {},
+      "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-055.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-atomic-inline-after-clamp-point-crash.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-auto-001-crash.html": {},
       "https://wpt.fyi/results/css/css-overflow/line-clamp/line-clamp-auto-001.html": {},
@@ -1289,7 +1298,6 @@
       "https://drafts.csswg.org/css-break-3/": {
         "anchors": [
           "propdef-orphans",
-          "propdef-break-inside",
           "propdef-break-before",
           "propdef-break-after"
         ]
@@ -1372,6 +1380,7 @@
           "propdef-overflow",
           "valdef-overflow-visible",
           "valdef-overflow-clip",
+          "propdef-overflow-inline",
           "scrollable-overflow",
           "ink-overflow",
           "scrollable-overflow-region",
@@ -1381,7 +1390,7 @@
           "valdef-overflow-scroll",
           "valdef-overflow-hidden",
           "valdef-overflow-auto",
-          "scroll-container",
+          "block-axis-scroll-container",
           "valdef-scrollbar-gutter-auto",
           "valdef-scrollbar-gutter-stable"
         ]

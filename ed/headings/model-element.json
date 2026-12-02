@@ -126,70 +126,70 @@
       "id": "the-model-element",
       "href": "https://immersive-web.github.io/model-element/#the-model-element",
       "level": 2,
-      "title": "The model element",
+      "title": "The modelInfo about the 'model' reference.#elementdef-modelReferenced in:1. Introduction (2) (3) (4) 2.3. Stateful interaction with model contents 3.5. Making model accessible 3.6. Providing a loading preview and fallback content 4. The model element (2) (3) 4.1. autoplay attribute 4.5. height attribute 4.6. loop attribute 4.7. poster attribute (2) (3) 4.9. width attribute 5.1. The source element’s parent is a model element (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) 8.2. Model pose 8.2.1. Restrictions on script-assigned transforms (2) 8.3.1. Replaced-element sizing (2) (3) 8.3.2. Poster display (2) (3) (4) 9. Events 10. Formats 11. HTML Integrations (2) (3) 11.2. Integrations with source element 13. Fullscreen integration 15.1. Secure contexts (2) (3) (4) (5) 15.2. CORS 16. Accessibility 16.2. For authors 16.3. For implementers Possible linking syntaxes:<{model}> element",
       "number": "4"
     },
     {
       "id": "autoplay-attribute",
       "href": "https://immersive-web.github.io/model-element/#autoplay-attribute",
       "level": 3,
-      "title": "autoplay attribute",
+      "title": "autoplayInfo about the 'autoplay' reference.#element-attrdef-model-autoplayReferenced in:4. The model element 4.1. autoplay attribute (2) (3) Possible linking syntaxes:<{model/autoplay}> attribute",
       "number": "4.1"
     },
     {
       "id": "stagemode-attribute",
       "href": "https://immersive-web.github.io/model-element/#stagemode-attribute",
       "level": 3,
-      "title": "stagemode attribute",
+      "title": "stagemodeInfo about the 'stagemode' reference.#element-attrdef-model-stagemodeReferenced in:4. The model element (2) 4.2. stagemode attribute (2) 8.2.5. Orbit fit Possible linking syntaxes:<{model/stagemode}> attribute",
       "number": "4.2"
     },
     {
       "id": "controls-attribute",
       "href": "https://immersive-web.github.io/model-element/#controls-attribute",
       "level": 3,
-      "title": "controls attribute",
+      "title": "controlsInfo about the 'controls' reference.#element-attrdef-model-controlsPossible linking syntaxes:<{model/controls}> attribute",
       "number": "4.3"
     },
     {
       "id": "crossorigin-attribute",
       "href": "https://immersive-web.github.io/model-element/#crossorigin-attribute",
       "level": 3,
-      "title": "crossorigin attribute",
+      "title": "crossoriginInfo about the 'crossorigin' reference.#element-attrdef-model-crossoriginReferenced in:4. The model element 4.4. crossorigin attribute (2) 15.2. CORS Possible linking syntaxes:<{model/crossorigin}> attribute",
       "number": "4.4"
     },
     {
       "id": "height-attribute",
       "href": "https://immersive-web.github.io/model-element/#height-attribute",
       "level": 3,
-      "title": "height attribute",
+      "title": "heightInfo about the 'height' reference.#element-attrdef-model-heightReferenced in:4. The model element 4.5. height attribute 8.2.3. Model bounds and fitting 8.2.4. Automatic fitting after resize 8.3.1. Replaced-element sizing Possible linking syntaxes:<{model/height}> attribute",
       "number": "4.5"
     },
     {
       "id": "loop-attribute",
       "href": "https://immersive-web.github.io/model-element/#loop-attribute",
       "level": 3,
-      "title": "loop attribute",
+      "title": "loopInfo about the 'loop' reference.#element-attrdef-model-loopReferenced in:4. The model element 4.6. loop attribute (2) (3) Possible linking syntaxes:<{model/loop}> attribute",
       "number": "4.6"
     },
     {
       "id": "poster-attribute",
       "href": "https://immersive-web.github.io/model-element/#poster-attribute",
       "level": 3,
-      "title": "poster attribute",
+      "title": "posterInfo about the 'poster' reference.#element-attrdef-model-posterReferenced in:4. The model element 4.7. poster attribute (2) (3) (4) (5) (6) Possible linking syntaxes:<{model/poster}> attribute",
       "number": "4.7"
     },
     {
       "id": "src-attribute",
       "href": "https://immersive-web.github.io/model-element/#src-attribute",
       "level": 3,
-      "title": "src attribute",
+      "title": "srcInfo about the 'src' reference.#element-attrdef-model-srcReferenced in:3.3. Supporting multiple formats 4. The model element (2) (3) 4.8. src attribute 5.1. The source element’s parent is a model element (2) (3) Possible linking syntaxes:<{model/src}> attribute",
       "number": "4.8"
     },
     {
       "id": "width-attribute",
       "href": "https://immersive-web.github.io/model-element/#width-attribute",
       "level": 3,
-      "title": "width attribute",
+      "title": "widthInfo about the 'width' reference.#element-attrdef-model-widthReferenced in:4. The model element 4.9. width attribute 8.2.3. Model bounds and fitting 8.2.4. Automatic fitting after resize 8.3.1. Replaced-element sizing Possible linking syntaxes:<{model/width}> attribute",
       "number": "4.9"
     },
     {
