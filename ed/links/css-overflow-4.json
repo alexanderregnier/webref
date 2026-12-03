@@ -425,7 +425,6 @@
           "overflow-concepts"
         ]
       },
-      "https://drafts.csswg.org/css-overflow-4/": {},
       "https://drafts.csswg.org/css-page-3/": {},
       "https://drafts.csswg.org/css-page-floats/": {},
       "https://drafts.csswg.org/css-position-3/": {},
@@ -1292,7 +1291,8 @@
           "propdef-margin",
           "border-edge",
           "unshaped-edge",
-          "content-edge"
+          "content-edge",
+          "padding"
         ]
       },
       "https://drafts.csswg.org/css-break-3/": {
@@ -1387,6 +1387,7 @@
           "propdef-scrollbar-gutter",
           "overlay-scrollbars",
           "scrollbar-gutter",
+          "overflow",
           "valdef-overflow-scroll",
           "valdef-overflow-hidden",
           "valdef-overflow-auto",
@@ -1434,6 +1435,7 @@
           "soft-wrap-opportunity",
           "propdef-overflow-wrap",
           "propdef-text-wrap-mode",
+          "propdef-word-break",
           "white-space",
           "other-space-separators",
           "preserved-white-space",
@@ -1502,11 +1504,6 @@
       "https://www.w3.org/TR/CSS21/visudet.html": {
         "anchors": [
           "strut"
-        ]
-      },
-      "https://www.w3.org/TR/css-overflow-4/": {
-        "anchors": [
-          "valdef-scrollbar-gutter-force"
         ]
       },
       "https://www.w3.org/policies/process/": {

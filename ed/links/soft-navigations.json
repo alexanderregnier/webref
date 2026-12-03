@@ -28,11 +28,9 @@
       "https://w3c.github.io/event-timing/": {},
       "https://w3c.github.io/hr-time/": {},
       "https://w3c.github.io/largest-contentful-paint/": {},
-      "https://w3c.github.io/navigation-timing/": {},
       "https://w3c.github.io/paint-timing/": {},
       "https://w3c.github.io/performance-timeline/": {},
       "https://webidl.spec.whatwg.org/": {},
-      "https://www.w3.org/TR/navigation-timing/": {},
       "https://www.w3.org/community/about/agreements/cla/": {},
       "https://www.w3.org/community/wicg/": {}
     },
@@ -76,16 +74,15 @@
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
         "anchors": [
-          "global-object",
           "concept-relevant-global",
           "concept-global-object-realm"
         ]
       },
       "https://infra.spec.whatwg.org/": {
         "anchors": [
-          "64-bit-unsigned-integer",
           "struct",
           "struct-item",
+          "64-bit-unsigned-integer",
           "assert",
           "map-exists",
           "map-set",
@@ -132,11 +129,6 @@
           "report-largest-contentful-paint"
         ]
       },
-      "https://w3c.github.io/navigation-timing/": {
-        "anchors": [
-          "performancenavigationtiming"
-        ]
-      },
       "https://w3c.github.io/paint-timing/": {
         "anchors": [
           "paint-timing-mixin",
@@ -152,22 +144,24 @@
       },
       "https://w3c.github.io/performance-timeline/": {
         "anchors": [
+          "dom-performanceentry-navigationid",
           "performanceentry",
-          "dfn-queue-a-performanceentry",
+          "dfn-current-navigation-id",
+          "dfn-increment-the-current-navigation-id",
           "dom-performanceentry-starttime",
           "dom-performanceentry-name",
           "dom-performanceentry-entrytype",
           "dom-performanceentry-duration",
-          "performance-entry-buffer"
+          "dfn-queue-a-performanceentry"
         ]
       },
       "https://webidl.spec.whatwg.org/": {
         "anchors": [
           "Exposed",
           "idl-unsigned-long-long",
-          "this",
           "Default",
           "idl-object",
+          "this",
           "default-tojson-steps"
         ]
       }

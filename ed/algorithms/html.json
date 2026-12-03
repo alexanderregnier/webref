@@ -7698,13 +7698,13 @@
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>density</var> be <var>img</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"images-processing-model:current-request-4\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"images-processing-model:current-pixel-density\">current\n   pixel density</a>.</p>"
+          "html": "<p>Let <var>density</var> be <var>img</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"images-processing-model:current-request-4\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"images-processing-model:current-pixel-density-2\">current\n   pixel density</a>.</p>"
         },
         {
-          "html": "<p>Let <var>dimensions</var> be <var>img</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"images-processing-model:current-request-5\">current request</a>'s\n    <a href=\"https://html.spec.whatwg.org/multipage/images.html#preferred-density-corrected-dimensions\" id=\"images-processing-model:preferred-density-corrected-dimensions\">preferred density-corrected dimensions</a>.</p>"
+          "html": "<p>Let <var>dimensions</var> be <var>img</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"images-processing-model:current-request-5\">current request</a>'s\n    <a href=\"https://html.spec.whatwg.org/multipage/images.html#preferred-density-corrected-dimensions\" id=\"images-processing-model:preferred-density-corrected-dimensions-2\">preferred density-corrected dimensions</a>.</p>"
         },
         {
-          "html": "<p>If <var>dimensions</var> is not null, then set\n   <var>dimensions</var>'s width to <var>dimensions</var>'s width divided by\n   <var>density</var>, set <var>dimensions</var>'s height to <var>dimensions</var>'s height\n   divided by <var>density</var>, and return <var>dimensions</var>.</p>"
+          "html": "<p>If <var>dimensions</var> is not null, then return a struct with its width set to\n   <var>dimensions</var>'s width divided by <var>density</var> and its height set to\n   <var>dimensions</var>'s height divided by <var>density</var>.</p>"
         },
         {
           "html": "<p>Let <var>intrinsicWidth</var>, <var>intrinsicHeight</var>, and\n   <var>intrinsicRatio</var> be <var>img</var>'s <a href=\"https://drafts.csswg.org/css-images/#natural-dimensions\" id=\"images-processing-model:natural-dimensions\" data-x-internal=\"natural-dimensions\">intrinsic\n   width, intrinsic height, and intrinsic aspect ratio</a>, if any, respectively.</p>"
@@ -7748,24 +7748,24 @@
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#update-the-source-set\" id=\"updating-the-image-data:update-the-source-set\">Update the source set</a> for <var>element</var>.</p>"
         },
         {
-          "html": "<p>If the user agent cannot support images, or its support for images has been disabled, then\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request\">current request</a> and the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request\">pending\n   request</a>, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-2\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state\">state</a> to\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-none\" id=\"updating-the-image-data:img-none\">unavailable</a>, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-2\">pending request</a> to null, and\n   return.</p>"
+          "html": "<p>If the user agent cannot support images, or its support for images has been disabled, then\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request\">current request</a> and the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request\">pending\n   request</a>, set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"updating-the-image-data:last-selected-source\">last selected source</a> to null, set the\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-2\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-none\" id=\"updating-the-image-data:img-none\">unavailable</a>, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-3\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"updating-the-image-data:current-pixel-density\">current pixel\n   density</a> to 1, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-2\">pending request</a> to null, and return.</p>"
         },
         {
-          "html": "<p>Let <var>previousURL</var> be the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-3\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url\">current URL</a>.</p>"
+          "html": "<p>Let <var>previousURL</var> be the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-4\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url\">current URL</a>.</p>"
         },
         {
-          "html": "<p>Let <var>selected source</var> be null and <var>selected pixel density</var> be undefined.\n\n   </p>"
+          "html": "<p>Let <var>selected source</var> be null and <var>selected pixel density</var> be\n   undefined.</p>"
         },
         {
           "html": "<p>If <var>element</var> does not <a href=\"https://html.spec.whatwg.org/multipage/images.html#use-srcset-or-picture\" id=\"updating-the-image-data:use-srcset-or-picture\">use <code>srcset</code> or\n   <code>picture</code></a> and it has a <code id=\"updating-the-image-data:attr-img-src\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#attr-img-src\">src</a></code> attribute\n   specified whose value is not the empty string, then set <var>selected source</var> to the value\n   of <var>element</var>'s <code id=\"updating-the-image-data:attr-img-src-2\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#attr-img-src\">src</a></code> attribute and set <var>selected\n   pixel density</var> to 1.0.</p>"
         },
         {
-          "html": "<p>Set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"updating-the-image-data:last-selected-source\">last selected source</a> to <var>selected\n   source</var>.</p>"
-        },
-        {
           "html": "If <var>selected source</var> is not null:",
-          "rationale": "let",
+          "rationale": "set",
           "steps": [
+            {
+              "html": "<p>Set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"updating-the-image-data:last-selected-source-2\">last selected source</a> to <var>selected\n     source</var>.</p>"
+            },
             {
               "html": "<p>Let <var>urlString</var> be the result of <a id=\"updating-the-image-data:encoding-parsing-and-serializing-a-url\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#encoding-parsing-and-serializing-a-url\">encoding-parsing-and-serializing a\n     URL</a> given <var>selected source</var>, relative to <var>element</var>'s <a id=\"updating-the-image-data:node-document-3\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node\n     document</a>.</p>"
             },
@@ -7783,19 +7783,16 @@
                   "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#ignore-higher-layer-caching\" id=\"updating-the-image-data:ignore-higher-layer-caching\">ignore higher-layer caching</a> flag for that entry.</p>"
                 },
                 {
-                  "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-2\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-4\">current request</a> and the\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-3\">pending request</a>.</p>"
+                  "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-2\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-5\">current request</a> and the\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-3\">pending request</a>.</p>"
                 },
                 {
                   "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-4\">pending request</a> to null.</p>"
                 },
                 {
-                  "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-5\">current request</a> to a new <a href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"updating-the-image-data:image-request\">image request</a> whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-data\" id=\"updating-the-image-data:img-req-data\">image data</a> is that of the entry and whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-2\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-all\" id=\"updating-the-image-data:img-all\">completely\n       available</a>.</p>"
+                  "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-6\">current request</a> to a new <a href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"updating-the-image-data:image-request\">image request</a> whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-data\" id=\"updating-the-image-data:img-req-data\">image data</a> is that of the entry, whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-2\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-all\" id=\"updating-the-image-data:img-all\">completely available</a>,\n       and whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"updating-the-image-data:current-pixel-density-2\">current pixel density</a> is <var>selected pixel density</var>.</p>"
                 },
                 {
                   "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#prepare-an-image-for-presentation\" id=\"updating-the-image-data:prepare-an-image-for-presentation\">Prepare the <span>current request</span>\n       for presentation</a> given <var>element</var>.</p>"
-                },
-                {
-                  "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-6\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"updating-the-image-data:current-pixel-density\">current pixel density</a> to <var>selected\n       pixel density</var>.</p>"
                 },
                 {
                   "html": "<a id=\"updating-the-image-data:queue-an-element-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">Queue an element task</a> on the <a id=\"updating-the-image-data:dom-manipulation-task-source\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task source</a>\n        given <var>element</var> and the following steps:",
@@ -7833,14 +7830,14 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-8\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-3\">state</a> to\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error\">broken</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-3\">abort the image request</a> for the\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-9\">current request</a> and the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-5\">pending request</a>, and set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-6\">pending\n     request</a> to null.</p>"
+              "html": "<p>Set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"updating-the-image-data:last-selected-source-3\">last selected source</a> to null, set the\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-8\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-3\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error\">broken</a>, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-9\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"updating-the-image-data:current-pixel-density-3\">current pixel\n     density</a> to 1, <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-3\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-10\">current request</a>\n     and the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-5\">pending request</a>, and set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-6\">pending request</a> to\n     null.</p>"
             },
             {
               "html": "<a id=\"updating-the-image-data:queue-an-element-task-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">Queue an element task</a> on the <a id=\"updating-the-image-data:dom-manipulation-task-source-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task source</a> given\n      <var>element</var> and the following steps:",
               "rationale": "change",
               "steps": [
                 {
-                  "html": "<p>Change the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-10\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-3\">current\n       URL</a> to the empty string.</p>"
+                  "html": "<p>Change the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-11\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-3\">current\n       URL</a> to the empty string.</p>"
                 },
                 {
                   "html": "<p>If all of the following are true:</p>\n\n        <ul><li><p><var>element</var> has a <code id=\"updating-the-image-data:attr-img-src-4\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#attr-img-src\">src</a></code> attribute or it\n         <a href=\"https://html.spec.whatwg.org/multipage/images.html#use-srcset-or-picture\" id=\"updating-the-image-data:use-srcset-or-picture-2\">uses <code>srcset</code> or\n         <code>picture</code></a>; and</p></li><li><p><i>maybe omit events</i> is not set or <var>previousURL</var> is not the empty\n         string,</p></li></ul>\n\n        <p>then <a href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"updating-the-image-data:concept-event-fire-2\" data-x-internal=\"concept-event-fire\">fire an event</a> named <code id=\"updating-the-image-data:event-error\"><a href=\"https://html.spec.whatwg.org/multipage/indices.html#event-error\">error</a></code> at <var>element</var>.</p>"
@@ -7856,6 +7853,9 @@
           "html": "<p>Set <var>selected source</var> to <var>selected</var>[0] and <var>selected pixel\n   density</var> to <var>selected</var>[1].</p>"
         },
         {
+          "html": "<p>Set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"updating-the-image-data:last-selected-source-4\">last selected source</a> to <var>selected\n   source</var>.</p>"
+        },
+        {
           "html": "<p>Let <var>urlString</var> be the result of <a id=\"updating-the-image-data:encoding-parsing-and-serializing-a-url-2\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#encoding-parsing-and-serializing-a-url\">encoding-parsing-and-serializing a\n   URL</a> given <var>selected source</var>, relative to <var>element</var>'s <a id=\"updating-the-image-data:node-document-5\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node\n   document</a>.</p>"
         },
         {
@@ -7863,10 +7863,10 @@
           "rationale": "abort",
           "steps": [
             {
-              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-4\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-11\">current request</a> and the\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-7\">pending request</a>.</p>"
+              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-4\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-12\">current request</a> and the\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-7\">pending request</a>.</p>"
             },
             {
-              "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-12\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-4\">state</a> to\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-2\">broken</a>.</p>"
+              "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-13\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-4\">state</a> to\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-2\">broken</a> and set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-14\">current request</a>'s\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"updating-the-image-data:current-pixel-density-4\">current pixel density</a> to <var>selected pixel density</var>.</p>"
             },
             {
               "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-8\">pending request</a> to null.</p>"
@@ -7876,7 +7876,7 @@
               "rationale": "change",
               "steps": [
                 {
-                  "html": "<p>Change the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-13\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-4\">current\n       URL</a> to <var>selected source</var>.</p>"
+                  "html": "<p>Change the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-15\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-4\">current\n       URL</a> to <var>selected source</var>.</p>"
                 },
                 {
                   "html": "<p>If <i>maybe omit events</i> is not set or <var>previousURL</var> is not equal to\n       <var>selected source</var>, then <a href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"updating-the-image-data:concept-event-fire-3\" data-x-internal=\"concept-event-fire\">fire an event</a>\n       named <code id=\"updating-the-image-data:event-error-2\"><a href=\"https://html.spec.whatwg.org/multipage/indices.html#event-error\">error</a></code> at <var>element</var>.</p>"
@@ -7889,14 +7889,23 @@
           ]
         },
         {
-          "html": "<p>If the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-9\">pending request</a> is not null and <var>urlString</var> is the same as\n   the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-10\">pending request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-5\">current URL</a>, then\n   return.</p>"
+          "html": "<p>If the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-9\">pending request</a> is not null and <var>urlString</var> is the same as\n   the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-10\">pending request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-5\">current URL</a>, then set the\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-11\">pending request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"updating-the-image-data:current-pixel-density-5\">current pixel density</a> to <var>selected pixel\n   density</var> and return.</p>"
         },
         {
-          "html": "If <var>urlString</var> is the same as the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-14\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-6\">current URL</a> and the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-15\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-5\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-inc\" id=\"updating-the-image-data:img-inc\">partially available</a>:",
+          "html": "If <var>urlString</var> is the same as the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-16\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-6\">current URL</a> and the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-17\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-5\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-inc\" id=\"updating-the-image-data:img-inc\">partially available</a>:",
           "rationale": "abort",
           "steps": [
             {
-              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-5\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-11\">pending request</a>.</p>"
+              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-5\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-12\">pending request</a>.</p>"
+            },
+            {
+              "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-13\">pending request</a> to null.</p>"
+            },
+            {
+              "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-18\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"updating-the-image-data:current-pixel-density-6\">current pixel density</a> to\n     <var>selected pixel density</var>.</p>"
+            },
+            {
+              "html": "<p>Update <var>element</var>'s presentation appropriately.</p>"
             },
             {
               "html": "<p>If <i>restart animation</i> is set, then <a id=\"updating-the-image-data:queue-an-element-task-4\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">queue an element task</a> on the\n     <a id=\"updating-the-image-data:dom-manipulation-task-source-4\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task source</a> given <var>element</var> to <a id=\"updating-the-image-data:restart-the-animation-2\" href=\"https://html.spec.whatwg.org/multipage/rendering.html#restart-the-animation\">restart\n     the animation</a>.</p>"
@@ -7907,13 +7916,13 @@
           ]
         },
         {
-          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-6\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-12\">pending request</a>.</p>"
+          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-6\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-14\">pending request</a> and set the\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-15\">pending request</a> to null.</p>"
         },
         {
-          "html": "<p>Set <var>image request</var> to a new <a href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"updating-the-image-data:image-request-2\">image request</a> whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-7\">current URL</a> is <var>urlString</var>.</p>"
+          "html": "<p>Let <var>image request</var> be a new <a href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"updating-the-image-data:image-request-2\">image request</a> whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"updating-the-image-data:img-req-url-7\">current URL</a> is <var>urlString</var> and whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"updating-the-image-data:current-pixel-density-7\">current pixel\n   density</a> is <var>selected pixel density</var>.</p>"
         },
         {
-          "html": "<p>If the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-16\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-6\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-none\" id=\"updating-the-image-data:img-none-2\">unavailable</a> or <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-3\">broken</a>, then set the\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-17\">current request</a> to <var>image request</var>. Otherwise, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-13\">pending\n   request</a> to <var>image request</var>.</p>"
+          "html": "<p>If the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-19\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-6\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-none\" id=\"updating-the-image-data:img-none-2\">unavailable</a> or <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-3\">broken</a>, then set the\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-20\">current request</a> to <var>image request</var>. Otherwise, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-16\">pending\n   request</a> to <var>image request</var>.</p>"
         },
         {
           "html": "<p>Let <var>request</var> be the result of <a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#create-a-potential-cors-request\" id=\"updating-the-image-data:create-a-potential-cors-request\">creating a potential-CORS request</a> given <var>urlString</var>, \"<code>image</code>\", and the current state of <var>element</var>'s <code id=\"updating-the-image-data:attr-img-crossorigin-3\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#attr-img-crossorigin\">crossorigin</a></code> content attribute.</p>"
@@ -7967,16 +7976,16 @@
                   "rationale": "if",
                   "steps": [
                     {
-                      "html": "<p>If <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-14\">pending request</a>\n        and at least one body part has been completely decoded,\n        <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-7\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-18\">current request</a>,\n        and <a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request\">upgrade the pending request to the current request</a>.</p>"
+                      "html": "<p>If <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-17\">pending request</a>\n        and at least one body part has been completely decoded,\n        <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-7\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-21\">current request</a>,\n        and <a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request\">upgrade the pending request to the current request</a>.</p>"
                     },
                     {
-                      "html": "<p>Otherwise, if <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-15\">pending request</a> and the\n       user agent is able to determine that <var>image request</var>'s image is corrupted in some\n       fatal way such that the image dimensions cannot be obtained, <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-8\">abort the image\n       request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-19\">current request</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request-2\">upgrade the pending request to the\n       current request</a>, and set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-20\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-7\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-4\">broken</a>.</p>"
+                      "html": "<p>Otherwise, if <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-18\">pending request</a> and the\n       user agent is able to determine that <var>image request</var>'s image is corrupted in some\n       fatal way such that the image dimensions cannot be obtained, <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-8\">abort the image\n       request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-22\">current request</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request-2\">upgrade the pending request to the\n       current request</a>, and set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-23\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-7\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-4\">broken</a>.</p>"
                     },
                     {
-                      "html": "<p>Otherwise, if <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-21\">current request</a>, its <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-8\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-none\" id=\"updating-the-image-data:img-none-3\">unavailable</a>, and the\n       user agent is able to determine <var>image request</var>'s image's width and height, set the\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-22\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-9\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-inc\" id=\"updating-the-image-data:img-inc-2\">partially available</a>.</p>"
+                      "html": "<p>Otherwise, if <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-24\">current request</a>, its <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-8\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-none\" id=\"updating-the-image-data:img-none-3\">unavailable</a>, and the\n       user agent is able to determine <var>image request</var>'s image's width and height, set the\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-25\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-9\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-inc\" id=\"updating-the-image-data:img-inc-2\">partially available</a>.</p>"
                     },
                     {
-                      "html": "<p>Otherwise, if <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-23\">current request</a>, its <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-10\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-none\" id=\"updating-the-image-data:img-none-4\">unavailable</a>, and the\n       user agent is able to determine that <var>image request</var>'s image is corrupted in some\n       fatal way such that the image dimensions cannot be obtained, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-24\">current\n       request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-11\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-5\">broken</a>.\n       </p>"
+                      "html": "<p>Otherwise, if <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-26\">current request</a>, its <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-10\">state</a> is <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-none\" id=\"updating-the-image-data:img-none-4\">unavailable</a>, and the\n       user agent is able to determine that <var>image request</var>'s image is corrupted in some\n       fatal way such that the image dimensions cannot be obtained, set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-27\">current\n       request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-11\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-5\">broken</a>.\n       </p>"
                     }
                   ],
                   "additional": [
@@ -7985,7 +7994,7 @@
                       "rationale": "set",
                       "steps": [
                         {
-                          "html": "<p>Set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-25\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-12\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-all\" id=\"updating-the-image-data:img-all-2\">completely\n       available</a>.</p>"
+                          "html": "<p>Set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-28\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-12\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-all\" id=\"updating-the-image-data:img-all-2\">completely\n       available</a>.</p>"
                         },
                         {
                           "html": "<p>If <i>maybe omit events</i> is not set or <var>previousURL</var> is not equal to\n       <var>urlString</var>, then <a id=\"updating-the-image-data:queue-an-element-task-5\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">queue an element task</a> on the <a id=\"updating-the-image-data:dom-manipulation-task-source-5\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task source</a>\n       given <var>element</var> to <a href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"updating-the-image-data:concept-event-fire-4\" data-x-internal=\"concept-event-fire\">fire an event</a>\n       named <code id=\"updating-the-image-data:event-load-2\"><a href=\"https://html.spec.whatwg.org/multipage/indices.html#event-load\">load</a></code> at <var>element</var>.</p>"
@@ -8000,23 +8009,23 @@
                   "rationale": "if",
                   "steps": [
                     {
-                      "html": "<p>If the user agent is able to determine <var>image request</var>'s image's width and\n       height, and <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-16\">pending request</a>, set <var>image\n       request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-13\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-inc\" id=\"updating-the-image-data:img-inc-3\">partially\n       available</a>.</p>"
+                      "html": "<p>If the user agent is able to determine <var>image request</var>'s image's width and\n       height, and <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-19\">pending request</a>, set <var>image\n       request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-13\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-inc\" id=\"updating-the-image-data:img-inc-3\">partially\n       available</a>.</p>"
                     },
                     {
-                      "html": "<p>Otherwise, if the user agent is able to determine <var>image request</var>'s image's\n       width and height, and <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-26\">current request</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#prepare-an-image-for-presentation\" id=\"updating-the-image-data:prepare-an-image-for-presentation-3\">prepare <var>image request</var> for\n       presentation</a> given <var>element</var> and set <var>image request</var>'s\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-14\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-inc\" id=\"updating-the-image-data:img-inc-4\">partially\n       available</a>.</p>"
+                      "html": "<p>Otherwise, if the user agent is able to determine <var>image request</var>'s image's\n       width and height, and <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-29\">current request</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#prepare-an-image-for-presentation\" id=\"updating-the-image-data:prepare-an-image-for-presentation-3\">prepare <var>image request</var> for\n       presentation</a> given <var>element</var> and set <var>image request</var>'s\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-14\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-inc\" id=\"updating-the-image-data:img-inc-4\">partially\n       available</a>.</p>"
                     },
                     {
-                      "html": "Otherwise, if the user agent is able to determine that <var>image request</var>'s image\n        is corrupted in some fatal way such that the image dimensions cannot be obtained, and\n        <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-17\">pending request</a>:",
+                      "html": "Otherwise, if the user agent is able to determine that <var>image request</var>'s image\n        is corrupted in some fatal way such that the image dimensions cannot be obtained, and\n        <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-20\">pending request</a>:",
                       "rationale": "abort",
                       "steps": [
                         {
-                          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-9\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-27\">current request</a> and the\n         <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-18\">pending request</a>.</p>"
+                          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-9\">Abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-30\">current request</a> and the\n         <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-21\">pending request</a>.</p>"
                         },
                         {
                           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request-3\">Upgrade the pending request to the current request</a>.</p>"
                         },
                         {
-                          "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-28\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-15\">state</a> to\n         <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-6\">broken</a>.</p>"
+                          "html": "<p>Set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-31\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-15\">state</a> to\n         <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-6\">broken</a>.</p>"
                         },
                         {
                           "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"updating-the-image-data:concept-event-fire-5\" data-x-internal=\"concept-event-fire\">Fire an event</a> named <code id=\"updating-the-image-data:event-error-3\"><a href=\"https://html.spec.whatwg.org/multipage/indices.html#event-error\">error</a></code> at <var>element</var>.</p>"
@@ -8024,7 +8033,7 @@
                       ]
                     },
                     {
-                      "html": "Otherwise, if the user agent is able to determine that <var>image request</var>'s image\n        is corrupted in some fatal way such that the image dimensions cannot be obtained, and\n        <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-29\">current request</a>:",
+                      "html": "Otherwise, if the user agent is able to determine that <var>image request</var>'s image\n        is corrupted in some fatal way such that the image dimensions cannot be obtained, and\n        <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-32\">current request</a>:",
                       "rationale": "abort",
                       "steps": [
                         {
@@ -8042,7 +8051,7 @@
                       "rationale": "if",
                       "steps": [
                         {
-                          "html": "<p>If <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-19\">pending request</a>,\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-11\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-31\">current request</a>,\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request-4\">upgrade the pending request to the current request</a>, and\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#prepare-an-image-for-presentation\" id=\"updating-the-image-data:prepare-an-image-for-presentation-4\">prepare <var>image request</var> for\n       presentation</a> given <var>element</var>.</p>"
+                          "html": "<p>If <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-22\">pending request</a>,\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-11\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-34\">current request</a>,\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request-4\">upgrade the pending request to the current request</a>, and\n       <a href=\"https://html.spec.whatwg.org/multipage/images.html#prepare-an-image-for-presentation\" id=\"updating-the-image-data:prepare-an-image-for-presentation-4\">prepare <var>image request</var> for\n       presentation</a> given <var>element</var>.</p>"
                         },
                         {
                           "html": "<p>Set <var>image request</var> to the <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-all\" id=\"updating-the-image-data:img-all-3\">completely\n       available</a> state.</p>"
@@ -8059,7 +8068,7 @@
                 },
                 {
                   "case": "Otherwise",
-                  "html": "<p>The image data is not in a supported file format; the user agent must set <var>image\n     request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-16\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-7\">broken</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-12\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-32\">current\n     request</a> and the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-20\">pending request</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request-5\">upgrade the pending request to the\n     current request</a> if <var>image request</var> is the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-21\">pending request</a>, and\n     then, if <i>maybe omit events</i> is not set or <var>previousURL</var> is not equal to\n     <var>urlString</var>, <a id=\"updating-the-image-data:queue-an-element-task-6\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">queue an element task</a> on the <a id=\"updating-the-image-data:dom-manipulation-task-source-6\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task\n     source</a> given <var>element</var> to <a href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"updating-the-image-data:concept-event-fire-8\" data-x-internal=\"concept-event-fire\">fire an\n     event</a> named <code id=\"updating-the-image-data:event-error-5\"><a href=\"https://html.spec.whatwg.org/multipage/indices.html#event-error\">error</a></code> at <var>element</var>.</p>"
+                  "html": "<p>The image data is not in a supported file format; the user agent must set <var>image\n     request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"updating-the-image-data:img-req-state-16\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-error\" id=\"updating-the-image-data:img-error-7\">broken</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#abort-the-image-request\" id=\"updating-the-image-data:abort-the-image-request-12\">abort the image request</a> for the <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-35\">current\n     request</a> and the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-23\">pending request</a>, and, if <var>image request</var> is the\n     <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-24\">pending request</a>, <a href=\"https://html.spec.whatwg.org/multipage/images.html#upgrade-the-pending-request-to-the-current-request\" id=\"updating-the-image-data:upgrade-the-pending-request-to-the-current-request-5\">upgrade the pending request to the current request</a>,\n     or otherwise set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-25\">pending request</a> to null. Then, if <i>maybe omit events</i> is\n     not set or <var>previousURL</var> is not equal to <var>urlString</var>, the user agent must\n     <a id=\"updating-the-image-data:queue-an-element-task-6\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">queue an element task</a> on the <a id=\"updating-the-image-data:dom-manipulation-task-source-6\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task source</a> given\n     <var>element</var> to <a href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"updating-the-image-data:concept-event-fire-8\" data-x-internal=\"concept-event-fire\">fire an event</a> named <code id=\"updating-the-image-data:event-error-5\"><a href=\"https://html.spec.whatwg.org/multipage/indices.html#event-error\">error</a></code> at <var>element</var>.</p>"
                 }
               ]
             }
@@ -8077,7 +8086,10 @@
           "html": "<p>If <var>image request</var> is null, then return.</p>"
         },
         {
-          "html": "<p>Forget <var>image request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-data\" id=\"updating-the-image-data:img-req-data-3\">image data</a>, if any.</p>"
+          "html": "<p>Forget <var>image request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-data\" id=\"updating-the-image-data:img-req-data-3\">image data</a>, if\n   any.</p>"
+        },
+        {
+          "html": "<p>Set <var>image request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#preferred-density-corrected-dimensions\" id=\"updating-the-image-data:preferred-density-corrected-dimensions\">preferred density-corrected dimensions</a> to\n   null.</p>"
         },
         {
           "html": "<p>Abort any instance of the <a href=\"https://fetch.spec.whatwg.org/#concept-fetch\" id=\"updating-the-image-data:concept-fetch-2\" data-x-internal=\"concept-fetch\">fetching</a> algorithm for\n   <var>image request</var>, discarding any pending tasks generated by that algorithm.</p>"
@@ -8091,10 +8103,10 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "<p>Set the <code id=\"updating-the-image-data:the-img-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-33\">current request</a> to the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-22\">pending request</a>.</p>"
+          "html": "<p>Set the <code id=\"updating-the-image-data:the-img-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"updating-the-image-data:current-request-36\">current request</a> to the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-26\">pending request</a>.</p>"
         },
         {
-          "html": "<p>Set the <code id=\"updating-the-image-data:the-img-element-8\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-23\">pending request</a> to null.</p>"
+          "html": "<p>Set the <code id=\"updating-the-image-data:the-img-element-8\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"updating-the-image-data:pending-request-27\">pending request</a> to null.</p>"
         }
       ]
     },
@@ -8102,8 +8114,11 @@
       "name": "prepare an image for presentation",
       "href": "https://html.spec.whatwg.org/multipage/images.html#prepare-an-image-for-presentation",
       "html": "To <dfn id=\"prepare-an-image-for-presentation\">prepare an image for presentation</dfn> for an <a href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"preparing-an-image-for-presentation:image-request\">image request</a>\n  <var>req</var> given image element <var>img</var>:",
-      "rationale": "let",
+      "rationale": "set",
       "steps": [
+        {
+          "html": "<p>Set <var>req</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#preferred-density-corrected-dimensions\" id=\"preparing-an-image-for-presentation:preferred-density-corrected-dimensions\">preferred density-corrected dimensions</a> to null.</p>"
+        },
         {
           "html": "<p>Let <var>exifTagMap</var> be the EXIF tags obtained from <var>req</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-data\" id=\"preparing-an-image-for-presentation:img-req-data\">image data</a>, as defined by the relevant codec.\n   <a href=\"https://html.spec.whatwg.org/multipage/references.html#refsEXIF\">[EXIF]</a></p>"
         },
@@ -8133,12 +8148,12 @@
               "html": "<p>If <var>req</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-data\" id=\"preparing-an-image-for-presentation:img-req-data-3\">image data</a> is\n     <a id=\"preparing-an-image-for-presentation:cors-cross-origin\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#cors-cross-origin\">CORS-cross-origin</a>, then set <var>img</var>'s <a id=\"preparing-an-image-for-presentation:natural-dimensions\" href=\"https://drafts.csswg.org/css-images/#natural-dimensions\" data-x-internal=\"natural-dimensions\">natural dimensions</a> to\n     <var>dimX</var> and <var>dimY</var>, and scale <var>img</var>'s pixel data\n     accordingly.</p>"
             },
             {
-              "html": "<p>Otherwise, set <var>req</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#preferred-density-corrected-dimensions\" id=\"preparing-an-image-for-presentation:preferred-density-corrected-dimensions\">preferred density-corrected dimensions</a> to a\n     struct with its width set to <var>dimX</var> and its height set to <var>dimY</var>.</p>"
+              "html": "<p>Otherwise, set <var>req</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#preferred-density-corrected-dimensions\" id=\"preparing-an-image-for-presentation:preferred-density-corrected-dimensions-2\">preferred density-corrected dimensions</a> to a\n     struct with its width set to <var>dimX</var> and its height set to <var>dimY</var>.</p>"
             }
           ]
         },
         {
-          "html": "<p>Update <var>req</var>'s <code id=\"preparing-an-image-for-presentation:the-img-element\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's presentation appropriately.</p>"
+          "html": "<p>Update <var>img</var>'s presentation appropriately.</p>"
         }
       ]
     },
@@ -8691,7 +8706,7 @@
           "html": "<p>⌛ Let <var>selected source</var> be <var>selected</var>[0] and <var>selected pixel\n   density</var> be <var>selected</var>[1].</p>"
         },
         {
-          "html": "<p>⌛ If <var>selected source</var> and <var>selected pixel\n   density</var> are the same as the element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"reacting-to-environment-changes:last-selected-source\">last selected source</a> and <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"reacting-to-environment-changes:current-pixel-density\">current\n   pixel density</a>, then return.</p>"
+          "html": "<p>⌛ If <var>selected source</var> and <var>selected pixel density</var> are the same\n   as the element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"reacting-to-environment-changes:last-selected-source\">last selected source</a> and the element's\n   <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-request\" id=\"reacting-to-environment-changes:current-request\">current request</a>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"reacting-to-environment-changes:current-pixel-density\">current pixel density</a>, then return.</p>"
         },
         {
           "html": "<p>⌛ Let <var>urlString</var> be the result of <a id=\"reacting-to-environment-changes:encoding-parsing-and-serializing-a-url\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#encoding-parsing-and-serializing-a-url\">encoding-parsing-and-serializing\n   a URL</a> given <var>selected source</var>, relative to the element's <a id=\"reacting-to-environment-changes:node-document-2\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node\n   document</a>.</p>"
@@ -8712,7 +8727,7 @@
           "html": "<p>⌛ Let <var>key</var> be a tuple consisting of <var>urlString</var>,\n   <var>corsAttributeState</var>, and, if <var>corsAttributeState</var> is not <a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#attr-crossorigin-none\" id=\"reacting-to-environment-changes:attr-crossorigin-none\">No CORS</a>, <var>origin</var>.</p>"
         },
         {
-          "html": "<p>⌛ Let <var>image request</var> be a new <a href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"reacting-to-environment-changes:image-request\">image request</a>\n   whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"reacting-to-environment-changes:img-req-url\">current URL</a> is <var>urlString</var>.</p>"
+          "html": "<p>⌛ Let <var>image request</var> be a new <a href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"reacting-to-environment-changes:image-request\">image request</a> whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-url\" id=\"reacting-to-environment-changes:img-req-url\">current URL</a> is <var>urlString</var> and whose <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"reacting-to-environment-changes:current-pixel-density-2\">current pixel\n   density</a> is <var>selected pixel density</var>.</p>"
         },
         {
           "html": "<p>⌛ Set the element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"reacting-to-environment-changes:pending-request-2\">pending request</a> to <var>image request</var>.</p>"
@@ -8725,13 +8740,13 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If the <code id=\"reacting-to-environment-changes:the-img-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element has experienced <a href=\"https://html.spec.whatwg.org/multipage/images.html#relevant-mutations\" id=\"reacting-to-environment-changes:relevant-mutations\">relevant mutations</a>\n     since this algorithm started, then set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"reacting-to-environment-changes:pending-request-3\">pending request</a> to null and abort these\n     steps.</p>"
+              "html": "<p>If <var>image request</var> is not the <code id=\"reacting-to-environment-changes:the-img-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"reacting-to-environment-changes:pending-request-3\">pending\n     request</a>, then return.</p>"
             },
             {
-              "html": "<p>Set the <code id=\"reacting-to-environment-changes:the-img-element-8\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"reacting-to-environment-changes:last-selected-source-2\">last selected source</a> to <var>selected\n     source</var> and the <code id=\"reacting-to-environment-changes:the-img-element-9\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#current-pixel-density\" id=\"reacting-to-environment-changes:current-pixel-density-2\">current pixel density</a> to\n     <var>selected pixel density</var>.</p>"
+              "html": "<p>If the <code id=\"reacting-to-environment-changes:the-img-element-8\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element has not experienced <a href=\"https://html.spec.whatwg.org/multipage/images.html#relevant-mutations\" id=\"reacting-to-environment-changes:relevant-mutations\">relevant mutations</a>\n     since this algorithm started, then set the <code id=\"reacting-to-environment-changes:the-img-element-9\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#last-selected-source\" id=\"reacting-to-environment-changes:last-selected-source-2\">last selected\n     source</a> to <var>selected source</var>.</p>"
             },
             {
-              "html": "<p>Set the <var>image request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"reacting-to-environment-changes:img-req-state\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-all\" id=\"reacting-to-environment-changes:img-all\">completely available</a>.</p>"
+              "html": "<p>Set <var>image request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-state\" id=\"reacting-to-environment-changes:img-req-state\">state</a> to <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-all\" id=\"reacting-to-environment-changes:img-all\">completely available</a>.</p>"
             },
             {
               "html": "<p>Add the image to the <a href=\"https://html.spec.whatwg.org/multipage/images.html#list-of-available-images\" id=\"reacting-to-environment-changes:list-of-available-images\">list of available images</a> using the key <var>key</var>,\n     with the <a href=\"https://html.spec.whatwg.org/multipage/images.html#ignore-higher-layer-caching\" id=\"reacting-to-environment-changes:ignore-higher-layer-caching\">ignore higher-layer caching</a> flag set.</p>"
@@ -8783,13 +8798,22 @@
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If <var>response</var>'s <a id=\"reacting-to-environment-changes:unsafe-response\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#unsafe-response\">unsafe response</a> is a <a id=\"reacting-to-environment-changes:network-error\" href=\"https://fetch.spec.whatwg.org/#concept-network-error\" data-x-internal=\"network-error\">network error</a>\n       or if the image format is unsupported (as determined by applying the <a href=\"https://mimesniff.spec.whatwg.org/#rules-for-sniffing-images-specifically\" id=\"reacting-to-environment-changes:content-type-sniffing:-image\" data-x-internal=\"content-type-sniffing:-image\">image sniffing rules</a>, again as mentioned\n       earlier), or if the user agent is able to determine that <var>image request</var>'s image is\n       corrupted in some fatal way such that the image dimensions cannot be obtained, or if the\n       resource type is <code id=\"reacting-to-environment-changes:multipart/x-mixed-replace-2\"><a href=\"https://html.spec.whatwg.org/multipage/iana.html#multipart/x-mixed-replace\">multipart/x-mixed-replace</a></code>, then set the <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"reacting-to-environment-changes:pending-request-4\">pending\n       request</a> to null and return.</p>"
+                  "html": "then:",
+                  "rationale": "queue",
+                  "steps": [
+                    {
+                      "html": "<p><a id=\"reacting-to-environment-changes:queue-an-element-task-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">Queue an element task</a> on the <a id=\"reacting-to-environment-changes:dom-manipulation-task-source-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task source</a>\n         given the <code id=\"reacting-to-environment-changes:the-img-element-13\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element to set the <code id=\"reacting-to-environment-changes:the-img-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"reacting-to-environment-changes:pending-request-4\">pending\n         request</a> to null if <var>image request</var> is the <code id=\"reacting-to-environment-changes:the-img-element-15\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element's\n         <a href=\"https://html.spec.whatwg.org/multipage/images.html#pending-request\" id=\"reacting-to-environment-changes:pending-request-5\">pending request</a>.</p>"
+                    },
+                    {
+                      "html": "<p>Return.</p>"
+                    }
+                  ]
                 },
                 {
                   "html": "<p>Otherwise, <var>response</var>'s <a id=\"reacting-to-environment-changes:unsafe-response-2\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#unsafe-response\">unsafe response</a> is <var>image\n       request</var>'s <a href=\"https://html.spec.whatwg.org/multipage/images.html#img-req-data\" id=\"reacting-to-environment-changes:img-req-data-2\">image data</a>. It can be either\n       <a id=\"reacting-to-environment-changes:cors-same-origin\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#cors-same-origin\">CORS-same-origin</a> or <a id=\"reacting-to-environment-changes:cors-cross-origin\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#cors-cross-origin\">CORS-cross-origin</a>; this affects the image's\n       interaction with other APIs (e.g., when used on a <code id=\"reacting-to-environment-changes:the-canvas-element\"><a href=\"https://html.spec.whatwg.org/multipage/canvas.html#the-canvas-element\">canvas</a></code>).</p>"
                 },
                 {
-                  "html": "<p><a id=\"reacting-to-environment-changes:queue-an-element-task-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">Queue an element task</a> on the <a id=\"reacting-to-environment-changes:dom-manipulation-task-source-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task source</a>\n       given the <code id=\"reacting-to-environment-changes:the-img-element-13\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element and <var>finishUpdate</var>.</p>"
+                  "html": "<p><a id=\"reacting-to-environment-changes:queue-an-element-task-3\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">Queue an element task</a> on the <a id=\"reacting-to-environment-changes:dom-manipulation-task-source-3\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\">DOM manipulation task source</a>\n       given the <code id=\"reacting-to-environment-changes:the-img-element-16\"><a href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element\">img</a></code> element and <var>finishUpdate</var>.</p>"
                 }
               ]
             }
@@ -13273,7 +13297,7 @@
               "html": "<p>If <var>node</var> is an <code id=\"the-select-element:the-option-element-18\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element, then <a href=\"https://infra.spec.whatwg.org/#list-append\" id=\"the-select-element:list-append\" data-x-internal=\"list-append\">append</a> <var>node</var> to <var>options</var>.</p>"
             },
             {
-              "html": "<p>If any of the following conditions are true:</p>\n\n      <ul><li><p><var>node</var> is a <code id=\"the-select-element:the-select-element-27\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element;</p></li><li><p><var>node</var> is an <code id=\"the-select-element:the-hr-element-2\"><a href=\"https://html.spec.whatwg.org/multipage/grouping-content.html#the-hr-element\">hr</a></code> element;</p></li><li><p><var>node</var> is an <code id=\"the-select-element:the-option-element-19\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element;</p></li><li><p><var>node</var> is a <code id=\"the-select-element:the-datalist-element\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-datalist-element\">datalist</a></code> element;</p></li><li><p><var>node</var> is an <code id=\"the-select-element:the-optgroup-element-3\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-optgroup-element\">optgroup</a></code> element and <var>node</var> has an\n       <a id=\"the-select-element:ancestor-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-ancestor\" data-x-internal=\"ancestor\">ancestor</a> <code id=\"the-select-element:the-optgroup-element-4\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-optgroup-element\">optgroup</a></code> in between itself and <var>select</var>,</p></li></ul>\n\n      <p>then set <var>node</var> to the next <a id=\"the-select-element:descendant\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" data-x-internal=\"descendant\">descendant</a> of <var>select</var> in\n      <a id=\"the-select-element:tree-order-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>, excluding <var>node</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"the-select-element:descendant-2\" data-x-internal=\"descendant\">descendants</a>, if any such node exists; otherwise null.</p>\n\n      <p>Otherwise, set <var>node</var> to the next <a id=\"the-select-element:descendant-3\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" data-x-internal=\"descendant\">descendant</a> of <var>select</var> in\n      <a id=\"the-select-element:tree-order-3\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>, if any such node exists; otherwise null.</p>"
+              "html": "<p>If any of the following conditions are true:</p>\n\n      <ul><li><p><var>node</var> is a <code id=\"the-select-element:the-select-element-27\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element;</p></li><li><p><var>node</var> is an <code id=\"the-select-element:the-hr-element-2\"><a href=\"https://html.spec.whatwg.org/multipage/grouping-content.html#the-hr-element\">hr</a></code> element;</p></li><li><p><var>node</var> is an <code id=\"the-select-element:the-option-element-19\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element;</p></li><li><p><var>node</var> is a <code id=\"the-select-element:the-datalist-element\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-datalist-element\">datalist</a></code> element;</p></li><li><p><var>node</var> is a <code id=\"the-select-element:the-selectedcontent-element\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element;</p></li><li><p><var>node</var> is an <code id=\"the-select-element:the-optgroup-element-3\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-optgroup-element\">optgroup</a></code> element and <var>node</var> has an\n       <a id=\"the-select-element:ancestor-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-ancestor\" data-x-internal=\"ancestor\">ancestor</a> <code id=\"the-select-element:the-optgroup-element-4\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-optgroup-element\">optgroup</a></code> in between itself and <var>select</var>,</p></li></ul>\n\n      <p>then set <var>node</var> to the next <a id=\"the-select-element:descendant\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" data-x-internal=\"descendant\">descendant</a> of <var>select</var> in\n      <a id=\"the-select-element:tree-order-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>, excluding <var>node</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"the-select-element:descendant-2\" data-x-internal=\"descendant\">descendants</a>, if any such node exists; otherwise null.</p>\n\n      <p>Otherwise, set <var>node</var> to the next <a id=\"the-select-element:descendant-3\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" data-x-internal=\"descendant\">descendant</a> of <var>select</var> in\n      <a id=\"the-select-element:tree-order-3\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>, if any such node exists; otherwise null.</p>"
             }
           ]
         },
@@ -13354,29 +13378,40 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-select-element:select-pending-selectedcontent-update\">pending\n   <code>selectedcontent</code> update</a> is true or <var>select</var> has no\n   <a id=\"the-select-element:descendant-4\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" data-x-internal=\"descendant\">descendant</a> <code id=\"the-select-element:the-selectedcontent-element\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> elements, then return.</p>"
+          "html": "<p>If <var>select</var> has the <code id=\"the-select-element:attr-select-multiple-10\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code> attribute\n    and <var>select</var> is on the <a id=\"the-select-element:stack-of-open-elements\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\">stack of open elements</a> of an <a id=\"the-select-element:html-parser\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-parser\">HTML\n    parser</a> or <a id=\"the-select-element:xml-parser\" href=\"https://html.spec.whatwg.org/multipage/xhtml.html#xml-parser\">XML parser</a>, then return.</p>"
+        },
+        {
+          "html": "<p>If <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-select-element:select-pending-selectedcontent-update\">pending\n   <code>selectedcontent</code> update</a> is true or <var>select</var> has no\n   <a id=\"the-select-element:descendant-4\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" data-x-internal=\"descendant\">descendant</a> <code id=\"the-select-element:the-selectedcontent-element-2\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> elements, then return.</p>"
         },
         {
           "html": "<p>Set <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-select-element:select-pending-selectedcontent-update-2\">pending\n   <code>selectedcontent</code> update</a> to true.</p>"
         },
         {
-          "html": "<a id=\"the-select-element:queue-a-microtask\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-microtask\">Queue a microtask</a> to run these steps:",
-          "rationale": "if",
-          "steps": [
-            {
-              "html": "<p>If <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-select-element:select-pending-selectedcontent-update-3\">pending\n     <code>selectedcontent</code> update</a> is false, then return.</p>"
-            },
-            {
-              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-a-select's-descendant-selectedcontent-elements\" id=\"the-select-element:update-a-select's-descendant-selectedcontent-elements-2\">Update a <code>select</code>'s descendant <code>selectedcontent</code>\n     elements</a> given <var>select</var>.</p>"
-            }
-          ]
+          "html": "<p><a id=\"the-select-element:queue-a-microtask\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-microtask\">Queue a microtask</a> to <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#perform-a-select's-pending-selectedcontent-update\" id=\"the-select-element:perform-a-select's-pending-selectedcontent-update\">perform a <code>select</code>'s pending\n   <code>selectedcontent</code> update</a> given <var>select</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "perform a select's pending selectedcontent update",
+      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#perform-a-select's-pending-selectedcontent-update",
+      "html": "To <dfn id=\"perform-a-select's-pending-selectedcontent-update\">perform a <code>select</code>'s pending <code>selectedcontent</code> update</dfn> given\n  a <code id=\"the-select-element:the-select-element-32\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element <var>select</var>:",
+      "rationale": "if",
+      "steps": [
+        {
+          "html": "<p>If <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-select-element:select-pending-selectedcontent-update-4\">pending\n   <code>selectedcontent</code> update</a> is false, then return.</p>"
+        },
+        {
+          "html": "<p>If <var>select</var> has the <code id=\"the-select-element:attr-select-multiple-12\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code>\n   attribute, then <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#clone-a-select's-options-into-its-descendant-selectedcontent-elements\" id=\"the-select-element:clone-a-select's-options-into-its-descendant-selectedcontent-elements\">clone a <code>select</code>'s <code>option</code>s into its descendant\n   <code>selectedcontent</code> elements</a> given <var>select</var>.</p>"
+        },
+        {
+          "html": "<p>Otherwise, <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-a-select's-descendant-selectedcontent-elements\" id=\"the-select-element:update-a-select's-descendant-selectedcontent-elements-2\">update a <code>select</code>'s descendant <code>selectedcontent</code>\n   elements</a> given <var>select</var>.</p>"
         }
       ]
     },
     {
       "name": "reset a select's selectedness",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#reset-a-select's-selectedness",
-      "html": "To <dfn id=\"reset-a-select's-selectedness\">reset a <code>select</code>'s selectedness</dfn>, given a <code id=\"the-select-element:the-select-element-31\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>select</var> and a boolean <var>hasChanged</var>:",
+      "html": "To <dfn id=\"reset-a-select's-selectedness\">reset a <code>select</code>'s selectedness</dfn>, given a <code id=\"the-select-element:the-select-element-33\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>select</var> and a boolean <var>hasChanged</var>:",
       "rationale": "if",
       "steps": [
         {
@@ -13391,27 +13426,30 @@
       ]
     },
     {
-      "html": "The <code id=\"the-select-element:the-select-element-32\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> <a id=\"the-select-element:html-element-attribute-change-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-attribute-change-steps\">HTML element attribute change steps</a>, given\n  <var>element</var>, <var>localName</var>, <var>oldValue</var>, and <var>value</var>, are:",
+      "html": "The <code id=\"the-select-element:the-select-element-34\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> <a id=\"the-select-element:html-element-attribute-change-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-attribute-change-steps\">HTML element attribute change steps</a>, given\n  <var>element</var>, <var>localName</var>, <var>oldValue</var>, and <var>value</var>, are:",
       "rationale": "if",
       "steps": [
         {
           "html": "<p>If <var>localName</var> is <code id=\"the-select-element:attr-select-size-7\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-size\">size</a></code>, then <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#reset-a-select's-selectedness\" id=\"the-select-element:reset-a-select's-selectedness\">reset a\n   <code>select</code>'s selectedness</a> given <var>element</var> and false.</p>"
         },
         {
-          "html": "<p>If <var>localName</var> is not <code id=\"the-select-element:attr-select-multiple-10\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code>, or\n   neither <var>oldValue</var> nor <var>value</var> is null, then return.</p>"
+          "html": "<p>If <var>localName</var> is not <code id=\"the-select-element:attr-select-multiple-13\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code>, or\n   neither <var>oldValue</var> nor <var>value</var> is null, then return.</p>"
         },
         {
-          "html": "<p>If <var>value</var> is null, then set the <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-15\">selectedness</a> of all but the first <code id=\"the-select-element:the-option-element-21\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code>\n   element with its <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-16\">selectedness</a> set to true in\n   <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-select-option-list\" id=\"the-select-element:concept-select-option-list-13\">list of options</a> to\n   false.</p>"
+          "html": "<p>If <var>value</var> is null, then set the <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-16\">selectedness</a> of all but the first <code id=\"the-select-element:the-option-element-23\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code>\n   element with its <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-17\">selectedness</a> set to true in\n   <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-select-option-list\" id=\"the-select-element:concept-select-option-list-13\">list of options</a> to\n   false.</p>"
         },
         {
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#reset-a-select's-selectedness\" id=\"the-select-element:reset-a-select's-selectedness-2\">Reset a <code>select</code>'s selectedness</a> given <var>element</var> and\n   true.</p>"
+        },
+        {
+          "html": "<p>If <var>oldValue</var> is null, then <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#clone-a-select's-options-into-its-descendant-selectedcontent-elements\" id=\"the-select-element:clone-a-select's-options-into-its-descendant-selectedcontent-elements-2\">clone a <code>select</code>'s\n   <code>option</code>s into its descendant <code>selectedcontent</code> elements</a> given\n   <var>element</var>.</p>"
         }
       ]
     },
     {
       "name": "send select update notifications",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#send-select-update-notifications",
-      "html": "To <dfn id=\"send-select-update-notifications\">send <code>select</code> update notifications</dfn> for a <code id=\"the-select-element:the-select-element-34\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>element</var>, <a id=\"the-select-element:queue-an-element-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">queue an element task</a> on the <a id=\"the-select-element:user-interaction-task-source\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#user-interaction-task-source\">user interaction task\n  source</a> given <var>element</var> to run these steps:",
+      "html": "To <dfn id=\"send-select-update-notifications\">send <code>select</code> update notifications</dfn> for a <code id=\"the-select-element:the-select-element-37\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>element</var>, <a id=\"the-select-element:queue-an-element-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">queue an element task</a> on the <a id=\"the-select-element:user-interaction-task-source\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#user-interaction-task-source\">user interaction task\n  source</a> given <var>element</var> to run these steps:",
       "rationale": "set",
       "steps": [
         {
@@ -13434,7 +13472,7 @@
     {
       "name": "set the selected index",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#set-the-selected-index",
-      "html": "To <dfn id=\"set-the-selected-index\">set the selected index</dfn> of a <code id=\"the-select-element:the-select-element-42\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>select</var> to a value <var>value</var>:",
+      "html": "To <dfn id=\"set-the-selected-index\">set the selected index</dfn> of a <code id=\"the-select-element:the-select-element-45\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>select</var> to a value <var>value</var>:",
       "rationale": "let",
       "steps": [
         {
@@ -13445,7 +13483,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "<p>Set <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-19\">selectedness</a>\n     to false.</p>"
+              "html": "<p>Set <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-20\">selectedness</a>\n     to false.</p>"
             },
             {
               "html": "<p>If <var>firstMatchingOption</var> is null and <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-index\" id=\"the-select-element:concept-option-index-2\">index</a> is equal to <var>value</var>, then set\n     <var>firstMatchingOption</var> to <var>option</var>.</p>"
@@ -13453,7 +13491,7 @@
           ]
         },
         {
-          "html": "<p>If <var>firstMatchingOption</var> is not null, then set <var>firstMatchingOption</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-20\">selectedness</a> to true and set\n   <var>firstMatchingOption</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-dirtiness\" id=\"the-select-element:concept-option-dirtiness-5\">dirtiness</a> to\n   true.</p>"
+          "html": "<p>If <var>firstMatchingOption</var> is not null, then set <var>firstMatchingOption</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-21\">selectedness</a> to true and set\n   <var>firstMatchingOption</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-dirtiness\" id=\"the-select-element:concept-option-dirtiness-5\">dirtiness</a> to\n   true.</p>"
         },
         {
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-a-select's-descendant-selectedcontent-elements\" id=\"the-select-element:update-a-select's-descendant-selectedcontent-elements-5\">Update a <code>select</code>'s descendant <code>selectedcontent</code>\n   elements</a> given <var>select</var>.</p>"
@@ -13472,7 +13510,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "<p>Set <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-23\">selectedness</a>\n     to false.</p>"
+              "html": "<p>Set <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-24\">selectedness</a>\n     to false.</p>"
             },
             {
               "html": "<p>If <var>firstMatchingOption</var> is null and <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-value\" id=\"the-select-element:concept-option-value-4\">value</a> is equal to the given value, then set\n     <var>firstMatchingOption</var> to <var>option</var>.</p>"
@@ -13480,7 +13518,7 @@
           ]
         },
         {
-          "html": "<p>If <var>firstMatchingOption</var> is not null, then set <var>firstMatchingOption</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-24\">selectedness</a> to true and set\n   <var>firstMatchingOption</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-dirtiness\" id=\"the-select-element:concept-option-dirtiness-6\">dirtiness</a> to\n   true.</p>"
+          "html": "<p>If <var>firstMatchingOption</var> is not null, then set <var>firstMatchingOption</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-select-element:concept-option-selectedness-25\">selectedness</a> to true and set\n   <var>firstMatchingOption</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-dirtiness\" id=\"the-select-element:concept-option-dirtiness-6\">dirtiness</a> to\n   true.</p>"
         },
         {
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-a-select's-descendant-selectedcontent-elements\" id=\"the-select-element:update-a-select's-descendant-selectedcontent-elements-6\">Update a <code>select</code>'s descendant <code>selectedcontent</code>\n   elements</a> given <a id=\"the-select-element:this-5\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>.</p>"
@@ -13565,7 +13603,7 @@
     {
       "name": "update an option's nearest ancestor select",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#update-an-option's-nearest-ancestor-select",
-      "html": "To <dfn id=\"update-an-option's-nearest-ancestor-select\">update an <code>option</code>'s nearest ancestor <code>select</code></dfn>, given an\n  <code id=\"the-option-element:the-option-element-21\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <var>option</var>, run these steps. They return a <a id=\"the-option-element:list\" href=\"https://infra.spec.whatwg.org/#list\" data-x-internal=\"list\">list</a> of\n  <code id=\"the-option-element:the-select-element-10\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> elements whose <a id=\"the-option-element:descendant\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" data-x-internal=\"descendant\">descendant</a> <code id=\"the-option-element:the-selectedcontent-element\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> elements\n  need updating.",
+      "html": "To <dfn id=\"update-an-option's-nearest-ancestor-select\">update an <code>option</code>'s nearest ancestor <code>select</code></dfn>, given an\n  <code id=\"the-option-element:the-option-element-24\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <var>option</var>, run these steps. They return a <a id=\"the-option-element:list\" href=\"https://infra.spec.whatwg.org/#list\" data-x-internal=\"list\">list</a> of\n  <code id=\"the-option-element:the-select-element-10\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> elements whose <a id=\"the-option-element:descendant\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" data-x-internal=\"descendant\">descendant</a> <code id=\"the-option-element:the-selectedcontent-element\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> elements\n  need updating.",
       "rationale": "let",
       "steps": [
         {
@@ -13594,7 +13632,7 @@
               "html": "<p>Let <var>hasChanged</var> be the result of running the <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedness-setting-algorithm\" id=\"the-option-element:selectedness-setting-algorithm\">selectedness setting\n     algorithm</a> given <var>select</var>.</p>"
             },
             {
-              "html": "<p>If <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-6\">selectedness</a> is\n     true or <var>hasChanged</var> is true, then <a href=\"https://infra.spec.whatwg.org/#list-append\" id=\"the-option-element:list-append\" data-x-internal=\"list-append\">append</a>\n     <var>select</var> to <var>result</var>.</p>"
+              "html": "<p>If <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-6\">selectedness</a> is\n      true, <var>hasChanged</var> is true, or <var>select</var> has the <code id=\"the-option-element:attr-select-multiple-2\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code> attribute, then <a href=\"https://infra.spec.whatwg.org/#list-append\" id=\"the-option-element:list-append\" data-x-internal=\"list-append\">append</a> <var>select</var> to <var>result</var>.</p>"
             }
           ]
         },
@@ -13604,7 +13642,7 @@
       ]
     },
     {
-      "html": "The <code id=\"the-option-element:the-option-element-22\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-insertion-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-insertion-steps\">HTML element insertion steps</a>, given\n  <var>insertedOption</var>, are:",
+      "html": "The <code id=\"the-option-element:the-option-element-26\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-insertion-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-insertion-steps\">HTML element insertion steps</a>, given\n  <var>insertedOption</var>, are:",
       "rationale": "let",
       "steps": [
         {
@@ -13619,14 +13657,14 @@
       ]
     },
     {
-      "html": "The <code id=\"the-option-element:the-option-element-24\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-post-connection-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-post-connection-steps\">HTML element post-connection steps</a>, given\n  <var>insertedOption</var>, are:",
+      "html": "The <code id=\"the-option-element:the-option-element-28\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-post-connection-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-post-connection-steps\">HTML element post-connection steps</a>, given\n  <var>insertedOption</var>, are:",
       "rationale": "let",
       "steps": [
         {
           "html": "<p>Let <var>select</var> be <var>insertedOption</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#cached-nearest-ancestor-select-element\" id=\"the-option-element:cached-nearest-ancestor-select-element-3\">cached nearest ancestor\n   <code>select</code> element</a>.</p>"
         },
         {
-          "html": "<p>If <var>select</var> is null or <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-option-element:select-pending-selectedcontent-update\">pending <code>selectedcontent</code> update</a>\n   is false, then return.</p>"
+          "html": "<p>If <var>select</var> is null, <var>select</var> has the <code id=\"the-option-element:attr-select-multiple-4\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code> attribute, or <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-option-element:select-pending-selectedcontent-update\">pending <code>selectedcontent</code>\n    update</a> is false, then return.</p>"
         },
         {
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-a-select's-descendant-selectedcontent-elements\" id=\"the-option-element:update-a-select's-descendant-selectedcontent-elements\">Update a <code>select</code>'s descendant <code>selectedcontent</code>\n   elements</a> given <var>select</var>.</p>"
@@ -13634,7 +13672,7 @@
       ]
     },
     {
-      "html": "The <code id=\"the-option-element:the-option-element-28\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-removing-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-removing-steps\">HTML element removing steps</a>, given\n  <var>removedNode</var>, <var>isSubtreeRoot</var>, and <var>oldAncestor</var>, are:",
+      "html": "The <code id=\"the-option-element:the-option-element-34\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-removing-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-removing-steps\">HTML element removing steps</a>, given\n  <var>removedNode</var>, <var>isSubtreeRoot</var>, and <var>oldAncestor</var>, are:",
       "rationale": "let",
       "steps": [
         {
@@ -13646,11 +13684,17 @@
       ]
     },
     {
-      "html": "The <code id=\"the-option-element:the-option-element-29\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-moving-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-moving-steps\">HTML element moving steps</a>, given <var>movedNode</var>,\n  <var>isSubtreeRoot</var>, and <var>oldAncestor</var>, are:",
+      "html": "The <code id=\"the-option-element:the-option-element-35\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-moving-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-moving-steps\">HTML element moving steps</a>, given <var>movedNode</var>,\n  <var>isSubtreeRoot</var>, and <var>oldAncestor</var>, are:",
       "rationale": "let",
       "steps": [
         {
           "html": "<p>Let <var>selects</var> be the result of <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-an-option's-nearest-ancestor-select\" id=\"the-option-element:update-an-option's-nearest-ancestor-select-3\">update an <code>option</code>'s nearest\n   ancestor <code>select</code></a> given <var>movedNode</var>.</p>"
+        },
+        {
+          "html": "<p>Let <var>newSelect</var> be <var>movedNode</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#cached-nearest-ancestor-select-element\" id=\"the-option-element:cached-nearest-ancestor-select-element-4\">cached nearest ancestor\n   <code>select</code> element</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>newSelect</var> is not null, <var>newSelect</var> has the <code id=\"the-option-element:attr-select-multiple-6\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code> attribute, <var>oldAncestor</var> is an\n    <a id=\"the-option-element:inclusive-descendant\" href=\"https://dom.spec.whatwg.org/#concept-tree-inclusive-descendant\" data-x-internal=\"inclusive-descendant\">inclusive descendant</a> of <var>newSelect</var>, and <var>selects</var> does not\n    <a href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"the-option-element:list-contains\" data-x-internal=\"list-contains\">contain</a> <var>newSelect</var>, then <a href=\"https://infra.spec.whatwg.org/#list-append\" id=\"the-option-element:list-append-2\" data-x-internal=\"list-append\">append</a> <var>newSelect</var> to <var>selects</var>.</p>"
         },
         {
           "html": "<p>For each <var>select</var> of <var>selects</var>: <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#queue-an-update-of-a-select's-descendant-selectedcontent-elements\" id=\"the-option-element:queue-an-update-of-a-select's-descendant-selectedcontent-elements-3\">queue an update of a\n   <code>select</code>'s descendant <code>selectedcontent</code> elements</a> given\n   <var>select</var>.</p>"
@@ -13658,7 +13702,7 @@
       ]
     },
     {
-      "html": "The <code id=\"the-option-element:the-option-element-30\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-attribute-change-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-attribute-change-steps\">HTML element attribute change steps</a>, given\n  <var>element</var>, <var>localName</var>, <var>oldValue</var>, and <var>value</var>, are:",
+      "html": "The <code id=\"the-option-element:the-option-element-37\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-attribute-change-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-attribute-change-steps\">HTML element attribute change steps</a>, given\n  <var>element</var>, <var>localName</var>, <var>oldValue</var>, and <var>value</var>, are:",
       "rationale": "if",
       "steps": [
         {
@@ -13675,15 +13719,15 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>oldValue</var> is null and <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-8\">selectedness</a> is false, then set\n     <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-9\">selectedness</a> to true and\n     set <var>hasChanged</var> to true.</p>"
+              "html": "<p>If <var>oldValue</var> is null and <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-9\">selectedness</a> is false, then set\n     <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-10\">selectedness</a> to true and\n     set <var>hasChanged</var> to true.</p>"
             },
             {
-              "html": "<p>If <var>value</var> is null and <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-10\">selectedness</a> is true, then set <var>element</var>'s\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-11\">selectedness</a> to false and set\n     <var>hasChanged</var> to true.</p>"
+              "html": "<p>If <var>value</var> is null and <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-11\">selectedness</a> is true, then set <var>element</var>'s\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-12\">selectedness</a> to false and set\n     <var>hasChanged</var> to true.</p>"
             }
           ]
         },
         {
-          "html": "<p>Let <var>select</var> be <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#cached-nearest-ancestor-select-element\" id=\"the-option-element:cached-nearest-ancestor-select-element-4\">cached nearest ancestor\n   <code>select</code> element</a>.</p>"
+          "html": "<p>Let <var>select</var> be <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#cached-nearest-ancestor-select-element\" id=\"the-option-element:cached-nearest-ancestor-select-element-5\">cached nearest ancestor\n   <code>select</code> element</a>.</p>"
         },
         {
           "html": "<p>If <var>select</var> is null, then return.</p>"
@@ -13694,14 +13738,14 @@
       ]
     },
     {
-      "html": "The <code id=\"the-option-element:the-option-element-33\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-children-parsed-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-children-parsed-steps\">HTML element children parsed steps</a>, given\n  <var>option</var>, are:",
+      "html": "The <code id=\"the-option-element:the-option-element-40\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> <a id=\"the-option-element:html-element-children-parsed-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-children-parsed-steps\">HTML element children parsed steps</a>, given\n  <var>option</var>, are:",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>select</var> be <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#cached-nearest-ancestor-select-element\" id=\"the-option-element:cached-nearest-ancestor-select-element-5\">cached nearest ancestor\n   <code>select</code> element</a>.</p>"
+          "html": "<p>Let <var>select</var> be <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#cached-nearest-ancestor-select-element\" id=\"the-option-element:cached-nearest-ancestor-select-element-6\">cached nearest ancestor\n   <code>select</code> element</a>.</p>"
         },
         {
-          "html": "<p>If <var>select</var> is null or <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-12\">selectedness</a> is false, then return.</p>"
+          "html": "<p>If <var>select</var> is null, <var>select</var> has the <code id=\"the-option-element:attr-select-multiple-9\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code> attribute, or <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-13\">selectedness</a> is false, then return.</p>"
         },
         {
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-a-select's-descendant-selectedcontent-elements\" id=\"the-option-element:update-a-select's-descendant-selectedcontent-elements-2\">Update a <code>select</code>'s descendant <code>selectedcontent</code>\n   elements</a> given <var>select</var>.</p>"
@@ -13711,18 +13755,18 @@
     {
       "name": "nearest ancestor select",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#option-element-nearest-ancestor-select",
-      "html": "To get the <dfn id=\"option-element-nearest-ancestor-select\">nearest ancestor\n  <code>select</code></dfn> given an <code id=\"the-option-element:element\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> <var>element</var>, run these steps. They\n  return a <code id=\"the-option-element:the-select-element-12\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element or null.",
+      "html": "To get the <dfn id=\"option-element-nearest-ancestor-select\">nearest ancestor\n  <code>select</code></dfn> given an <code id=\"the-option-element:element\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> <var>element</var>, run these steps. They\n  return a <code id=\"the-option-element:the-select-element-15\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element or null.",
       "rationale": "let",
       "steps": [
         {
           "html": "<p>Let <var>ancestorOptgroup</var> be null.</p>"
         },
         {
-          "html": "For each <var>ancestor</var> of <var>element</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-tree-ancestor\" id=\"the-option-element:ancestor-2\" data-x-internal=\"ancestor\">ancestors</a>,\n    in reverse <a id=\"the-option-element:tree-order-3\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>:",
+          "html": "For each <var>ancestor</var> of <var>element</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-tree-ancestor\" id=\"the-option-element:ancestor-3\" data-x-internal=\"ancestor\">ancestors</a>,\n    in reverse <a id=\"the-option-element:tree-order-3\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>ancestor</var> is a <code id=\"the-option-element:the-datalist-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-datalist-element\">datalist</a></code>, <code id=\"the-option-element:the-hr-element-3\"><a href=\"https://html.spec.whatwg.org/multipage/grouping-content.html#the-hr-element\">hr</a></code>, or\n     <code id=\"the-option-element:the-option-element-34\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element, then return null.</p>"
+              "html": "<p>If <var>ancestor</var> is a <code id=\"the-option-element:the-datalist-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-datalist-element\">datalist</a></code>, <code id=\"the-option-element:the-hr-element-3\"><a href=\"https://html.spec.whatwg.org/multipage/grouping-content.html#the-hr-element\">hr</a></code>, <code id=\"the-option-element:the-option-element-42\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code>,\n      or <code id=\"the-option-element:the-selectedcontent-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element, then return null.</p>"
             },
             {
               "html": "If <var>ancestor</var> is an <code id=\"the-option-element:the-optgroup-element-4\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-optgroup-element\">optgroup</a></code> element:",
@@ -13737,7 +13781,7 @@
               ]
             },
             {
-              "html": "<p>If <var>ancestor</var> is a <code id=\"the-option-element:the-select-element-13\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code>, then return\n     <var>ancestor</var>.</p>"
+              "html": "<p>If <var>ancestor</var> is a <code id=\"the-option-element:the-select-element-17\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code>, then return\n     <var>ancestor</var>.</p>"
             }
           ]
         },
@@ -13749,11 +13793,11 @@
     {
       "name": "clone selected option into select button",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#clone-selected-option-into-select-button",
-      "html": "To <dfn id=\"clone-selected-option-into-select-button\">clone selected <code>option</code> into <code>select</code> button</dfn>, given a\n  <code id=\"the-option-element:the-select-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element <var>select</var>:",
+      "html": "To <dfn id=\"clone-selected-option-into-select-button\">clone selected <code>option</code> into <code>select</code> button</dfn>, given a\n  <code id=\"the-option-element:the-select-element-18\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element <var>select</var>:",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>option</var> be the first element of <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-select-option-list\" id=\"the-option-element:concept-select-option-list-3\">option list</a> whose <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-13\">selectedness</a> is set to true, if such an element\n   exists; otherwise null.</p>"
+          "html": "<p>Let <var>option</var> be the first element of <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-select-option-list\" id=\"the-option-element:concept-select-option-list-5\">option list</a> whose <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-14\">selectedness</a> is set to true, if such an element\n   exists; otherwise null.</p>"
         },
         {
           "html": "<p>Let <var>text</var> be the empty string.</p>"
@@ -13788,13 +13832,13 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "<p>Set <a id=\"the-option-element:this-6\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-15\">selectedness</a> to\n   the given value.</p>"
+          "html": "<p>Set <a id=\"the-option-element:this-6\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-16\">selectedness</a> to\n   the given value.</p>"
         },
         {
           "html": "<p>Set <a id=\"the-option-element:this-7\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-dirtiness\" id=\"the-option-element:concept-option-dirtiness-2\">dirtiness</a> to\n   true.</p>"
         },
         {
-          "html": "<p>Let <var>select</var> be <a id=\"the-option-element:this-8\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#cached-nearest-ancestor-select-element\" id=\"the-option-element:cached-nearest-ancestor-select-element-6\">cached nearest ancestor\n   <code>select</code> element</a>.</p>"
+          "html": "<p>Let <var>select</var> be <a id=\"the-option-element:this-8\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#cached-nearest-ancestor-select-element\" id=\"the-option-element:cached-nearest-ancestor-select-element-7\">cached nearest ancestor\n   <code>select</code> element</a>.</p>"
         },
         {
           "html": "<p>If <var>select</var> is null, then return.</p>"
@@ -13843,7 +13887,7 @@
           "html": "<p>If <var>defaultSelected</var> is true, then <a href=\"https://dom.spec.whatwg.org/#concept-element-attributes-set-value\" id=\"the-option-element:concept-element-attributes-set-value-2\" data-x-internal=\"concept-element-attributes-set-value\">set an attribute value</a> for <var>option</var>\n   using \"<code id=\"the-option-element:attr-option-selected-11\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-option-selected\">selected</a></code>\" and the empty string.</p>"
         },
         {
-          "html": "<p>If <var>selected</var> is true, then set <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-16\">selectedness</a> to true; otherwise set its <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-17\">selectedness</a> to false (even if\n   <var>defaultSelected</var> is true).</p>"
+          "html": "<p>If <var>selected</var> is true, then set <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-17\">selectedness</a> to true; otherwise set its <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-option-element:concept-option-selectedness-18\">selectedness</a> to false (even if\n   <var>defaultSelected</var> is true).</p>"
         },
         {
           "html": "<p>Return <var>option</var>.</p>"
@@ -13978,17 +14022,26 @@
     {
       "name": "update a select's descendant selectedcontent elements",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#update-a-select's-descendant-selectedcontent-elements",
-      "html": "To <dfn id=\"update-a-select's-descendant-selectedcontent-elements\">update a <code>select</code>'s descendant <code>selectedcontent</code> elements</dfn>\n  given a <code id=\"the-selectedcontent-element:the-select-element-5\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element <var>select</var>:",
-      "rationale": "set",
+      "html": "To <dfn id=\"update-a-select's-descendant-selectedcontent-elements\">update a <code>select</code>'s descendant <code>selectedcontent</code> elements</dfn>\n  given a <code id=\"the-selectedcontent-element:the-select-element-9\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element <var>select</var>:",
+      "rationale": "let",
       "steps": [
         {
-          "html": "<p>Set <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-selectedcontent-element:select-pending-selectedcontent-update\">pending\n   <code>selectedcontent</code> update</a> to false.</p>"
+          "html": "<p>Let <var>descendantSelectedcontents</var> be a <a id=\"the-selectedcontent-element:list\" href=\"https://infra.spec.whatwg.org/#list\" data-x-internal=\"list\">list</a> of <var>select</var>'s\n   <a href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"the-selectedcontent-element:descendant\" data-x-internal=\"descendant\">descendants</a>, in <a id=\"the-selectedcontent-element:tree-order\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>, that are\n   <code id=\"the-selectedcontent-element:the-selectedcontent-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> elements whose <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-2\">disabled</a> is false.</p>"
         },
         {
-          "html": "<p>If <var>select</var> has the <code id=\"the-selectedcontent-element:attr-select-multiple\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code>\n   attribute, then return.</p>"
+          "html": "If <var>select</var> has the <code id=\"the-selectedcontent-element:attr-select-multiple-3\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code>\n    attribute:",
+          "rationale": "for",
+          "steps": [
+            {
+              "html": "<p>For each <var>selectedcontent</var> of <var>descendantSelectedcontents</var>:\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-the-selectedness-of-a-selectedcontent's-cloned-options\" id=\"the-selectedcontent-element:update-the-selectedness-of-a-selectedcontent's-cloned-options\">update the selectedness of a <code>selectedcontent</code>'s cloned\n     <code>option</code>s</a> given <var>selectedcontent</var>.</p>"
+            },
+            {
+              "html": "<p>Return.</p>"
+            }
+          ]
         },
         {
-          "html": "<p>Let <var>descendantSelectedcontents</var> be a <a id=\"the-selectedcontent-element:list\" href=\"https://infra.spec.whatwg.org/#list\" data-x-internal=\"list\">list</a> of <var>select</var>'s\n   <a href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"the-selectedcontent-element:descendant\" data-x-internal=\"descendant\">descendants</a>, in <a id=\"the-selectedcontent-element:tree-order\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>, that are\n   <code id=\"the-selectedcontent-element:the-selectedcontent-element-6\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> elements whose <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-2\">disabled</a> is false.</p>"
+          "html": "<p>Set <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-selectedcontent-element:select-pending-selectedcontent-update-2\">pending\n   <code>selectedcontent</code> update</a> to false.</p>"
         },
         {
           "html": "<p>For each <var>selectedcontent</var> of <var>descendantSelectedcontents</var>:\n   <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-a-selectedcontent\" id=\"the-selectedcontent-element:update-a-selectedcontent\">update a <code>selectedcontent</code></a> given <var>select</var> and\n   <var>selectedcontent</var>.</p>"
@@ -13996,16 +14049,36 @@
       ]
     },
     {
+      "name": "clone a select's options into its descendant selectedcontent elements",
+      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#clone-a-select's-options-into-its-descendant-selectedcontent-elements",
+      "html": "To <dfn id=\"clone-a-select's-options-into-its-descendant-selectedcontent-elements\">clone a <code>select</code>'s <code>option</code>s into its descendant\n  <code>selectedcontent</code> elements</dfn> given a <code id=\"the-selectedcontent-element:the-select-element-10\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>select</var>:",
+      "rationale": "set",
+      "steps": [
+        {
+          "html": "<p>Set <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-selectedcontent-element:select-pending-selectedcontent-update-3\">pending\n   <code>selectedcontent</code> update</a> to false.</p>"
+        },
+        {
+          "html": "<p>If <var>select</var> is on the <a id=\"the-selectedcontent-element:stack-of-open-elements\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\">stack of open elements</a> of an <a id=\"the-selectedcontent-element:html-parser\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-parser\">HTML\n    parser</a> or <a id=\"the-selectedcontent-element:xml-parser\" href=\"https://html.spec.whatwg.org/multipage/xhtml.html#xml-parser\">XML parser</a>, then return.</p>"
+        },
+        {
+          "html": "<p>Let <var>descendantSelectedcontents</var> be a <a id=\"the-selectedcontent-element:list-2\" href=\"https://infra.spec.whatwg.org/#list\" data-x-internal=\"list\">list</a> of <var>select</var>'s\n   <a href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"the-selectedcontent-element:descendant-2\" data-x-internal=\"descendant\">descendants</a>, in <a id=\"the-selectedcontent-element:tree-order-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>, that are\n   <code id=\"the-selectedcontent-element:the-selectedcontent-element-8\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> elements whose <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-3\">disabled</a> is false.</p>"
+        },
+        {
+          "html": "<p>For each <var>selectedcontent</var> of <var>descendantSelectedcontents</var>:\n   <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#clone-multiple-options-into-a-selectedcontent\" id=\"the-selectedcontent-element:clone-multiple-options-into-a-selectedcontent\">clone multiple <code>option</code>s into a <code>selectedcontent</code></a> given\n   <var>select</var> and <var>selectedcontent</var>.</p>"
+        }
+      ]
+    },
+    {
       "name": "update a selectedcontent",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#update-a-selectedcontent",
-      "html": "To <dfn id=\"update-a-selectedcontent\">update a <code>selectedcontent</code></dfn> given a <code id=\"the-selectedcontent-element:the-select-element-6\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>select</var> and a <code id=\"the-selectedcontent-element:the-selectedcontent-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element <var>selectedcontent</var>:",
+      "html": "To <dfn id=\"update-a-selectedcontent\">update a <code>selectedcontent</code></dfn> given a <code id=\"the-selectedcontent-element:the-select-element-12\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>select</var> and a <code id=\"the-selectedcontent-element:the-selectedcontent-element-9\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element <var>selectedcontent</var>:",
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-3\">disabled</a> is\n   true, then return.</p>"
+          "html": "<p>If <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-4\">disabled</a> is\n   true, then return.</p>"
         },
         {
-          "html": "<p>Let <var>option</var> be the first <code id=\"the-selectedcontent-element:the-option-element-4\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> in <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-select-option-list\" id=\"the-selectedcontent-element:concept-select-option-list\">list of options</a> whose <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-selectedcontent-element:concept-option-selectedness\">selectedness</a> is true, if any such <code id=\"the-selectedcontent-element:the-option-element-5\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code>\n   exists; otherwise null.</p>"
+          "html": "<p>Let <var>option</var> be the first <code id=\"the-selectedcontent-element:the-option-element-13\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> in <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-select-option-list\" id=\"the-selectedcontent-element:concept-select-option-list-2\">list of options</a> whose <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-selectedcontent-element:concept-option-selectedness-2\">selectedness</a> is true, if any such <code id=\"the-selectedcontent-element:the-option-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code>\n   exists; otherwise null.</p>"
         },
         {
           "html": "<p>If <var>option</var> is null, then <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#clear-a-selectedcontent\" id=\"the-selectedcontent-element:clear-a-selectedcontent\">clear a <code>selectedcontent</code></a>\n   given <var>selectedcontent</var>.</p>"
@@ -14016,14 +14089,11 @@
       ]
     },
     {
-      "name": "clone an option into a selectedcontent",
-      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#clone-an-option-into-a-selectedcontent",
-      "html": "To <dfn id=\"clone-an-option-into-a-selectedcontent\">clone an <code>option</code> into a <code>selectedcontent</code></dfn>, given an\n  <code id=\"the-selectedcontent-element:the-option-element-6\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element <var>option</var> and a <code id=\"the-selectedcontent-element:the-selectedcontent-element-8\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element\n  <var>selectedcontent</var>:",
-      "rationale": "let",
+      "name": "clone an option's children",
+      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#clone-an-option's-children",
+      "html": "To <dfn id=\"clone-an-option's-children\">clone an <code>option</code>'s children</dfn>, given an <code id=\"the-selectedcontent-element:the-option-element-15\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element\n  <var>option</var> and a <a id=\"the-selectedcontent-element:node\" href=\"https://dom.spec.whatwg.org/#interface-node\" data-x-internal=\"node\">node</a> <var>target</var>:",
+      "rationale": "for",
       "steps": [
-        {
-          "html": "<p>Let <var>documentFragment</var> be the result of <a href=\"https://dom.spec.whatwg.org/#create-a-document-fragment\" id=\"the-selectedcontent-element:create-a-document-fragment\" data-x-internal=\"create-a-document-fragment\">creating a document fragment</a> given <var>option</var>'s <a id=\"the-selectedcontent-element:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node\n   document</a>.</p>"
-        },
         {
           "html": "For each <var>child</var> of <var>option</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-tree-child\" id=\"the-selectedcontent-element:concept-tree-child\" data-x-internal=\"concept-tree-child\">children</a>:",
           "rationale": "let",
@@ -14032,15 +14102,29 @@
               "html": "<p>Let <var>childClone</var> be the result of running <a href=\"https://dom.spec.whatwg.org/#concept-node-clone\" id=\"the-selectedcontent-element:concept-node-clone\" data-x-internal=\"concept-node-clone\">clone</a> given <var>child</var> with <a href=\"https://dom.spec.whatwg.org/#clone-a-node-subtree\" id=\"the-selectedcontent-element:concept-node-clone-subtree\" data-x-internal=\"concept-node-clone-subtree\">subtree</a> set to true.</p>"
             },
             {
-              "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-node-append\" id=\"the-selectedcontent-element:concept-node-append\" data-x-internal=\"concept-node-append\">Append</a> <var>childClone</var> to\n     <var>documentFragment</var>.</p>"
+              "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-node-append\" id=\"the-selectedcontent-element:concept-node-append\" data-x-internal=\"concept-node-append\">Append</a> <var>childClone</var> to\n     <var>target</var>.</p>"
             }
           ]
         },
         {
-          "html": "<p>Let <var>removedElements</var> be all elements that are <a href=\"https://dom.spec.whatwg.org/#concept-shadow-including-descendant\" id=\"the-selectedcontent-element:shadow-including-descendant\" data-x-internal=\"shadow-including-descendant\">shadow-including descendants</a> of <var>documentFragment</var> and are\n   <code id=\"the-selectedcontent-element:the-script-element\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-script-element\">script</a></code>, <a id=\"the-selectedcontent-element:svg-script\" href=\"https://w3c.github.io/svgwg/svg2-draft/interact.html#elementdef-script\" data-x-internal=\"svg-script\">SVG <code>script</code></a>, <code id=\"the-selectedcontent-element:frame\"><a href=\"https://html.spec.whatwg.org/multipage/obsolete.html#frame\">frame</a></code>,\n   <code id=\"the-selectedcontent-element:the-iframe-element\"><a href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-iframe-element\">iframe</a></code>, <code id=\"the-selectedcontent-element:the-embed-element\"><a href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-embed-element\">embed</a></code>, or <code id=\"the-selectedcontent-element:the-object-element\"><a href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-object-element\">object</a></code> elements, in\n   <a id=\"the-selectedcontent-element:shadow-including-tree-order\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-tree-order\" data-x-internal=\"shadow-including-tree-order\">shadow-including tree order</a>.</p>"
+          "html": "<p>Let <var>removedElements</var> be all elements that are <a href=\"https://dom.spec.whatwg.org/#concept-shadow-including-descendant\" id=\"the-selectedcontent-element:shadow-including-descendant\" data-x-internal=\"shadow-including-descendant\">shadow-including descendants</a> of <var>target</var> and are\n   <code id=\"the-selectedcontent-element:the-script-element\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-script-element\">script</a></code>, <a id=\"the-selectedcontent-element:svg-script\" href=\"https://w3c.github.io/svgwg/svg2-draft/interact.html#elementdef-script\" data-x-internal=\"svg-script\">SVG <code>script</code></a>, <code id=\"the-selectedcontent-element:frame\"><a href=\"https://html.spec.whatwg.org/multipage/obsolete.html#frame\">frame</a></code>,\n   <code id=\"the-selectedcontent-element:the-iframe-element\"><a href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-iframe-element\">iframe</a></code>, <code id=\"the-selectedcontent-element:the-embed-element\"><a href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-embed-element\">embed</a></code>, or <code id=\"the-selectedcontent-element:the-object-element\"><a href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-object-element\">object</a></code> elements, in\n   <a id=\"the-selectedcontent-element:shadow-including-tree-order\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-tree-order\" data-x-internal=\"shadow-including-tree-order\">shadow-including tree order</a>.</p>"
         },
         {
           "html": "<p>For each element <var>element</var> of <var>removedElements</var>: <a href=\"https://dom.spec.whatwg.org/#concept-node-remove\" id=\"the-selectedcontent-element:concept-node-remove\" data-x-internal=\"concept-node-remove\">remove</a> <var>element</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "clone an option into a selectedcontent",
+      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#clone-an-option-into-a-selectedcontent",
+      "html": "To <dfn id=\"clone-an-option-into-a-selectedcontent\">clone an <code>option</code> into a <code>selectedcontent</code></dfn>, given an\n  <code id=\"the-selectedcontent-element:the-option-element-16\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element <var>option</var> and a <code id=\"the-selectedcontent-element:the-selectedcontent-element-10\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element\n  <var>selectedcontent</var>:",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>documentFragment</var> be the result of <a href=\"https://dom.spec.whatwg.org/#create-a-document-fragment\" id=\"the-selectedcontent-element:create-a-document-fragment\" data-x-internal=\"create-a-document-fragment\">creating a document fragment</a> given <var>option</var>'s <a id=\"the-selectedcontent-element:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node\n   document</a>.</p>"
+        },
+        {
+          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#clone-an-option's-children\" id=\"the-selectedcontent-element:clone-an-option's-children\">Clone an <code>option</code>'s children</a> given <var>option</var> and\n   <var>documentFragment</var>.</p>"
         },
         {
           "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-node-replace-all\" id=\"the-selectedcontent-element:concept-node-replace-all\" data-x-internal=\"concept-node-replace-all\">Replace all</a> with\n   <var>documentFragment</var> within <var>selectedcontent</var>.</p>"
@@ -14048,18 +14132,73 @@
       ]
     },
     {
-      "name": "clear a selectedcontent",
-      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#clear-a-selectedcontent",
-      "html": "To <dfn id=\"clear-a-selectedcontent\">clear a <code>selectedcontent</code></dfn> given a <code id=\"the-selectedcontent-element:the-selectedcontent-element-9\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element\n  <var>selectedcontent</var>:",
-      "rationale": "replace",
+      "name": "clone multiple options into a selectedcontent",
+      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#clone-multiple-options-into-a-selectedcontent",
+      "html": "To <dfn id=\"clone-multiple-options-into-a-selectedcontent\">clone multiple <code>option</code>s into a <code>selectedcontent</code></dfn>, given a\n  <code id=\"the-selectedcontent-element:the-select-element-13\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element <var>select</var> and a <code id=\"the-selectedcontent-element:the-selectedcontent-element-11\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element\n  <var>selectedcontent</var>:",
+      "rationale": "let",
       "steps": [
         {
-          "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-node-replace-all\" id=\"the-selectedcontent-element:concept-node-replace-all-2\" data-x-internal=\"concept-node-replace-all\">Replace all</a> with null within\n   <var>selectedcontent</var>.</p>"
+          "html": "<p>Let <var>documentFragment</var> be the result of <a href=\"https://dom.spec.whatwg.org/#create-a-document-fragment\" id=\"the-selectedcontent-element:create-a-document-fragment-2\" data-x-internal=\"create-a-document-fragment\">creating a document fragment</a> given <var>selectedcontent</var>'s <a id=\"the-selectedcontent-element:node-document-2\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node\n   document</a>.</p>"
+        },
+        {
+          "html": "For each <var>option</var> of <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-select-option-list\" id=\"the-selectedcontent-element:concept-select-option-list-3\">list of options</a>:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>optionClone</var> be the result of running <a href=\"https://dom.spec.whatwg.org/#concept-node-clone\" id=\"the-selectedcontent-element:concept-node-clone-2\" data-x-internal=\"concept-node-clone\">clone</a> given <var>option</var>.</p>"
+            },
+            {
+              "html": "<p>Set <var>optionClone</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#source-option\" id=\"the-selectedcontent-element:source-option\">source <code>option</code></a> to\n     <var>option</var>.</p>"
+            },
+            {
+              "html": "<p>Set <var>optionClone</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-selectedcontent-element:concept-option-selectedness-3\">selectedness</a> to <var>option</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-selectedcontent-element:concept-option-selectedness-4\">selectedness</a>.</p>"
+            },
+            {
+              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#clone-an-option's-children\" id=\"the-selectedcontent-element:clone-an-option's-children-2\">Clone an <code>option</code>'s children</a> given <var>option</var> and\n     <var>optionClone</var>.</p>"
+            },
+            {
+              "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-node-append\" id=\"the-selectedcontent-element:concept-node-append-2\" data-x-internal=\"concept-node-append\">Append</a> <var>optionClone</var> to\n     <var>documentFragment</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-node-replace-all\" id=\"the-selectedcontent-element:concept-node-replace-all-2\" data-x-internal=\"concept-node-replace-all\">Replace all</a> with\n   <var>documentFragment</var> within <var>selectedcontent</var>.</p>"
         }
       ]
     },
     {
-      "html": "The <code id=\"the-selectedcontent-element:the-selectedcontent-element-10\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> <a id=\"the-selectedcontent-element:html-element-insertion-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-insertion-steps\">HTML element insertion steps</a>, given\n  <var>selectedcontent</var>, are:",
+      "name": "update the selectedness of a selectedcontent's cloned options",
+      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#update-the-selectedness-of-a-selectedcontent's-cloned-options",
+      "html": "To <dfn id=\"update-the-selectedness-of-a-selectedcontent's-cloned-options\">update the selectedness of a <code>selectedcontent</code>'s cloned\n  <code>option</code>s</dfn>, given a <code id=\"the-selectedcontent-element:the-selectedcontent-element-12\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element\n  <var>selectedcontent</var>:",
+      "rationale": "for",
+      "steps": [
+        {
+          "html": "For each <var>child</var> of <var>selectedcontent</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-tree-child\" id=\"the-selectedcontent-element:concept-tree-child-2\" data-x-internal=\"concept-tree-child\">children</a>:",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>child</var> is not an <code id=\"the-selectedcontent-element:the-option-element-18\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element or <var>child</var>'s\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#source-option\" id=\"the-selectedcontent-element:source-option-2\">source <code>option</code></a> is null, then <a id=\"the-selectedcontent-element:continue\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" data-x-internal=\"continue\">continue</a>.</p>"
+            },
+            {
+              "html": "<p>Set <var>child</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-selectedcontent-element:concept-option-selectedness-7\">selectedness</a>\n     to the <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#concept-option-selectedness\" id=\"the-selectedcontent-element:concept-option-selectedness-8\">selectedness</a> of <var>child</var>'s\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#source-option\" id=\"the-selectedcontent-element:source-option-3\">source <code>option</code></a>.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear a selectedcontent",
+      "href": "https://html.spec.whatwg.org/multipage/form-elements.html#clear-a-selectedcontent",
+      "html": "To <dfn id=\"clear-a-selectedcontent\">clear a <code>selectedcontent</code></dfn> given a <code id=\"the-selectedcontent-element:the-selectedcontent-element-13\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element\n  <var>selectedcontent</var>:",
+      "rationale": "replace",
+      "steps": [
+        {
+          "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-node-replace-all\" id=\"the-selectedcontent-element:concept-node-replace-all-3\" data-x-internal=\"concept-node-replace-all\">Replace all</a> with null within\n   <var>selectedcontent</var>.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <code id=\"the-selectedcontent-element:the-selectedcontent-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> <a id=\"the-selectedcontent-element:html-element-insertion-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-insertion-steps\">HTML element insertion steps</a>, given\n  <var>selectedcontent</var>, are:",
       "rationale": "let",
       "steps": [
         {
@@ -14069,7 +14208,7 @@
           "html": "<p>If <var>selectedcontent</var> is not <a id=\"the-selectedcontent-element:connected\" href=\"https://dom.spec.whatwg.org/#connected\" data-x-internal=\"connected\">connected</a>, then return.</p>"
         },
         {
-          "html": "<p>If <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-4\">disabled</a> is\n   true, <var>select</var> is null, or <var>select</var> has the <code id=\"the-selectedcontent-element:attr-select-multiple-2\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code> attribute, then return.</p>"
+          "html": "<p>If <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-5\">disabled</a> is\n   true or <var>select</var> is null, then return.</p>"
         },
         {
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#queue-an-update-of-a-select's-descendant-selectedcontent-elements\" id=\"the-selectedcontent-element:queue-an-update-of-a-select's-descendant-selectedcontent-elements\">Queue an update of a <code>select</code>'s descendant <code>selectedcontent</code>\n   elements</a> given <var>select</var>.</p>"
@@ -14077,35 +14216,35 @@
       ]
     },
     {
-      "html": "The <code id=\"the-selectedcontent-element:the-selectedcontent-element-11\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> <a id=\"the-selectedcontent-element:html-element-post-connection-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-post-connection-steps\">HTML element post-connection steps</a>, given\n  <var>selectedcontent</var>, are:",
+      "html": "The <code id=\"the-selectedcontent-element:the-selectedcontent-element-15\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> <a id=\"the-selectedcontent-element:html-element-post-connection-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-post-connection-steps\">HTML element post-connection steps</a>, given\n  <var>selectedcontent</var>, are:",
       "rationale": "let",
       "steps": [
         {
           "html": "<p>Let <var>select</var> be <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-cached-select\" id=\"the-selectedcontent-element:selectedcontent-cached-select-2\">cached <code>select</code></a>.</p>"
         },
         {
-          "html": "<p>If <var>select</var> is null or <var>select</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#select-pending-selectedcontent-update\" id=\"the-selectedcontent-element:select-pending-selectedcontent-update-2\">pending <code>selectedcontent</code> update</a>\n   is false, then return.</p>"
+          "html": "<p>If <var>select</var> is null, then return.</p>"
         },
         {
-          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#update-a-select's-descendant-selectedcontent-elements\" id=\"the-selectedcontent-element:update-a-select's-descendant-selectedcontent-elements\">Update a <code>select</code>'s descendant <code>selectedcontent</code>\n   elements</a> given <var>select</var>.</p>"
+          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#perform-a-select's-pending-selectedcontent-update\" id=\"the-selectedcontent-element:perform-a-select's-pending-selectedcontent-update\">Perform a <code>select</code>'s pending <code>selectedcontent</code> update</a>\n   given <var>select</var>.</p>"
         }
       ]
     },
     {
-      "html": "The <code id=\"the-selectedcontent-element:the-selectedcontent-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> <a id=\"the-selectedcontent-element:html-element-moving-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-moving-steps\">HTML element moving steps</a>, given\n  <var>movedNode</var>, <var>isSubtreeRoot</var>, and <var>oldAncestor</var>, are:",
+      "html": "The <code id=\"the-selectedcontent-element:the-selectedcontent-element-18\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> <a id=\"the-selectedcontent-element:html-element-moving-steps\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-moving-steps\">HTML element moving steps</a>, given\n  <var>movedNode</var>, <var>isSubtreeRoot</var>, and <var>oldAncestor</var>, are:",
       "rationale": "let",
       "steps": [
         {
           "html": "<p>Let <var>oldSelect</var> be <var>movedNode</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-cached-select\" id=\"the-selectedcontent-element:selectedcontent-cached-select-3\">cached <code>select</code></a>.</p>"
         },
         {
-          "html": "<p>Let <var>wasDisabled</var> be <var>movedNode</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-5\">disabled</a>.</p>"
+          "html": "<p>Let <var>wasDisabled</var> be <var>movedNode</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-6\">disabled</a>.</p>"
         },
         {
           "html": "<p>Let <var>select</var> be the result of <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#recalculate-a-selectedcontent-element's-disabledness\" id=\"the-selectedcontent-element:recalculate-a-selectedcontent-element's-disabledness-3\">recalculate a <code>selectedcontent</code>\n   element's disabledness</a> given <var>movedNode</var>.</p>"
         },
         {
-          "html": "<p>If <var>movedNode</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-6\">disabled</a> is\n   true, <var>select</var> is null, or <var>select</var> has the <code id=\"the-selectedcontent-element:attr-select-multiple-3\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-select-multiple\">multiple</a></code> attribute, then return.</p>"
+          "html": "<p>If <var>movedNode</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-7\">disabled</a> is\n   true or <var>select</var> is null, then return.</p>"
         },
         {
           "html": "<p>If <var>wasDisabled</var> is false and <var>select</var> is <var>oldSelect</var>, then\n    return.</p>"
@@ -14118,33 +14257,33 @@
     {
       "name": "recalculate a selectedcontent element's disabledness",
       "href": "https://html.spec.whatwg.org/multipage/form-elements.html#recalculate-a-selectedcontent-element's-disabledness",
-      "html": "To <dfn id=\"recalculate-a-selectedcontent-element's-disabledness\">recalculate a <code>selectedcontent</code> element's disabledness</dfn>, given a\n  <code id=\"the-selectedcontent-element:the-selectedcontent-element-15\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element <var>selectedcontent</var>, run these steps. They return a\n  <code id=\"the-selectedcontent-element:the-select-element-7\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element or null.",
+      "html": "To <dfn id=\"recalculate-a-selectedcontent-element's-disabledness\">recalculate a <code>selectedcontent</code> element's disabledness</dfn>, given a\n  <code id=\"the-selectedcontent-element:the-selectedcontent-element-19\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element <var>selectedcontent</var>, run these steps. They return a\n  <code id=\"the-selectedcontent-element:the-select-element-15\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element or null.",
       "rationale": "let",
       "steps": [
         {
           "html": "<p>Let <var>nearestSelectAncestor</var> be null.</p>"
         },
         {
-          "html": "<p>Set <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-7\">disabled</a>\n   to false.</p>"
+          "html": "<p>Set <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-8\">disabled</a>\n   to false.</p>"
         },
         {
-          "html": "For each <var>ancestor</var> of <var>selectedcontent</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-tree-ancestor\" id=\"the-selectedcontent-element:ancestor\" data-x-internal=\"ancestor\">ancestors</a>, in reverse <a id=\"the-selectedcontent-element:tree-order-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>:",
+          "html": "For each <var>ancestor</var> of <var>selectedcontent</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-tree-ancestor\" id=\"the-selectedcontent-element:ancestor\" data-x-internal=\"ancestor\">ancestors</a>, in reverse <a id=\"the-selectedcontent-element:tree-order-3\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" data-x-internal=\"tree-order\">tree order</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "If <var>ancestor</var> is a <code id=\"the-selectedcontent-element:the-select-element-8\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element:",
+              "html": "If <var>ancestor</var> is a <code id=\"the-selectedcontent-element:the-select-element-16\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element:",
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If <var>nearestSelectAncestor</var> is null, then set <var>nearestSelectAncestor</var>\n       to <var>ancestor</var> and <a id=\"the-selectedcontent-element:continue\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" data-x-internal=\"continue\">continue</a>.</p>"
+                  "html": "<p>If <var>nearestSelectAncestor</var> is null, then set <var>nearestSelectAncestor</var>\n       to <var>ancestor</var> and <a id=\"the-selectedcontent-element:continue-2\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" data-x-internal=\"continue\">continue</a>.</p>"
                 },
                 {
-                  "html": "<p>Set <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-8\">disabled</a> to true and <a id=\"the-selectedcontent-element:break\" href=\"https://infra.spec.whatwg.org/#iteration-break\" data-x-internal=\"break\">break</a>.</p>"
+                  "html": "<p>Set <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-9\">disabled</a> to true and <a id=\"the-selectedcontent-element:break\" href=\"https://infra.spec.whatwg.org/#iteration-break\" data-x-internal=\"break\">break</a>.</p>"
                 }
               ]
             },
             {
-              "html": "<p>If <var>ancestor</var> is an <code id=\"the-selectedcontent-element:the-option-element-8\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element or a\n     <code id=\"the-selectedcontent-element:the-selectedcontent-element-16\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element, then set <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-9\">disabled</a> to true and <a id=\"the-selectedcontent-element:break-2\" href=\"https://infra.spec.whatwg.org/#iteration-break\" data-x-internal=\"break\">break</a>.</p>"
+              "html": "<p>If <var>ancestor</var> is an <code id=\"the-selectedcontent-element:the-option-element-24\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element\">option</a></code> element or a\n     <code id=\"the-selectedcontent-element:the-selectedcontent-element-20\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-selectedcontent-element\">selectedcontent</a></code> element, then set <var>selectedcontent</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#selectedcontent-disabled\" id=\"the-selectedcontent-element:selectedcontent-disabled-10\">disabled</a> to true and <a id=\"the-selectedcontent-element:break-2\" href=\"https://infra.spec.whatwg.org/#iteration-break\" data-x-internal=\"break\">break</a>.</p>"
             }
           ]
         },
